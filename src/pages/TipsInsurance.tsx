@@ -90,9 +90,9 @@ const TipsInsurance = () => {
         <img src={heroInsuranceTips} alt="Rental car keys and insurance documents on a desk at Dalaman Airport" className="absolute inset-0 w-full h-full object-cover" loading="eager" fetchpriority="high" />
         <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/75 to-primary/50" />
         <div className="relative z-10 max-w-4xl mx-auto px-4 py-16 text-center text-white">
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">&Ouml;l&uuml;deniz Car Rental Tips &mdash; Insurance, Rules &amp; Scam Protection</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6">Ölüdeniz Car Rental Tips — Insurance, Rules &amp; Scam Protection</h1>
           <p className="text-lg md:text-xl leading-relaxed text-white/90">
-            Renting a car in &Ouml;l&uuml;deniz gives you access to the Lycian Coast, the Turquoise Coast, Mu&#x11F;la Province, and the Turkish Aegean through day trips on the D400 highway to Fethiye, G&ouml;cek, Dalyan, Ka&#x15F;, Kalkan, Sakl&#x131;kent Gorge, Patara Beach, and &Ouml;l&uuml;deniz&rsquo;s Blue Lagoon. This guide explains rental insurance in Turkey, airport pickup at Dalaman Airport (DLM), common scam patterns, and traffic fines so you can compare offers with clear numbers rather than generic promises. For example, a Fiat Egea or Renault Clio may be advertised from &euro;18/day with CDW, while an upgrade to SCDW or FDW can push the price to &euro;25&ndash;&euro;40/day depending on season and deposit rules.
+            Renting a car in Ölüdeniz gives you access to the Lycian Coast, the Turquoise Coast, Mu&#x11F;la Province, and the Turkish Aegean through day trips on the D400 highway to Fethiye, Göcek, Dalyan, Ka&#x15F;, Kalkan, Sakl&#x131;kent Gorge, Patara Beach, and Ölüdeniz’s Blue Lagoon. This guide explains rental insurance in Turkey, airport pickup at Dalaman Airport (DLM), common scam patterns, and traffic fines so you can compare offers with clear numbers rather than generic promises. For example, a Fiat Egea or Renault Clio may be advertised from €18/day with CDW, while an upgrade to SCDW or FDW can push the price to €25–€40/day depending on season and deposit rules.
           </p>
         </div>
       </section>
@@ -116,12 +116,12 @@ const TipsInsurance = () => {
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Kasko, CDW, and the deductible explained</h3>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            In Turkish rental contracts, <em>Kasko</em> is the local term commonly used for Collision Damage Waiver (CDW), and it usually includes a deductible, also called excess, franchise, or <em>muafiyet</em>. A standard rental quote in Fethiye can show a base rate of &euro;20/day for a Renault Symbol with a &euro;500&ndash;&euro;900 excess, while a full rental counter upgrade may reduce that amount to zero excess for an additional &euro;8&ndash;&euro;15/day. This matters because the preauthorisation on your card is often set to the size of the deductible, so a zero excess offer usually means a smaller deposit hold but a higher daily rate.
+            In Turkish rental contracts, <em>Kasko</em> is the local term commonly used for Collision Damage Waiver (CDW), and it usually includes a deductible, also called excess, franchise, or <em>muafiyet</em>. A standard rental quote in Fethiye can show a base rate of €20/day for a Renault Symbol with a €500–€900 excess, while a full rental counter upgrade may reduce that amount to zero excess for an additional €8–€15/day. This matters because the preauthorisation on your card is often set to the size of the deductible, so a zero excess offer usually means a smaller deposit hold but a higher daily rate.
           </p>
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">SCDW and FDW reduce financial exposure</h3>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            Super CDW (SCDW) and Full Damage Waiver (FDW), sometimes marketed as full coverage, usually reduce or remove the deductible and may add protection for windscreens, tires, headlights, and underbody damage. In local listings, &ldquo;zero excess&rdquo; can also appear as <em>tam kasko</em> or <em>g&uuml;venceli paket</em>, and the best offers for a Hyundai Bayon or Opel Astra often sit around &euro;28/day to &euro;45/day in peak summer. Caveat: many companies still exclude roof damage, lost keys, wrong-fuel damage, and off-road damage unless those items are explicitly listed in writing.
+            Super CDW (SCDW) and Full Damage Waiver (FDW), sometimes marketed as full coverage, usually reduce or remove the deductible and may add protection for windscreens, tires, headlights, and underbody damage. In local listings, “zero excess” can also appear as <em>tam kasko</em> or <em>güvenceli paket</em>, and the best offers for a Hyundai Bayon or Opel Astra often sit around €28/day to €45/day in peak summer. Caveat: many companies still exclude roof damage, lost keys, wrong-fuel damage, and off-road damage unless those items are explicitly listed in writing.
           </p>
 
           <div className="overflow-x-auto mb-6">
@@ -138,19 +138,19 @@ const TipsInsurance = () => {
                 <tr className="bg-white">
                   <td className="p-3 border-b">Basic CDW</td>
                   <td className="p-3 border-b">Kasko</td>
-                  <td className="p-3 border-b text-right">&euro;500&ndash;&euro;900 excess</td>
+                  <td className="p-3 border-b text-right">€500–€900 excess</td>
                   <td className="p-3 border-b">Lowest headline rate</td>
                 </tr>
                 <tr className="bg-[#F7F5F0]">
                   <td className="p-3 border-b">SCDW</td>
                   <td className="p-3 border-b">S&#x131;f&#x131;r muafiyetli kasko</td>
-                  <td className="p-3 border-b text-right">&euro;0 excess</td>
+                  <td className="p-3 border-b text-right">€0 excess</td>
                   <td className="p-3 border-b">Lower deposit hold</td>
                 </tr>
                 <tr className="bg-white">
                   <td className="p-3 border-b">FDW / full coverage</td>
                   <td className="p-3 border-b">Tam kasko</td>
-                  <td className="p-3 border-b text-right">&euro;0 excess, broader protection</td>
+                  <td className="p-3 border-b text-right">€0 excess, broader protection</td>
                   <td className="p-3 border-b">Highest daily rate</td>
                 </tr>
                 <tr className="bg-[#F7F5F0]">
@@ -165,7 +165,7 @@ const TipsInsurance = () => {
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Third-party liability is mandatory under Turkish law</h3>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            Every rental car in Turkey must carry ZMSS, also called <em>Zorunlu Trafik Sigortas&#x131;</em> or compulsory third-party liability insurance, because it is required under the Highway Traffic Law (<em>Karayollar&#x131; Trafik Kanunu</em>) and enforced nationwide. The policy covers damage to other vehicles, property, and third-party bodily injury, while the renter still faces the rental company&rsquo;s CDW or Kasko excess for damage to the rental car itself. Caveat: ZMSS does not pay for your own car&rsquo;s damage, so a claim on a Fiat Linea or Citroen C3 can still leave you responsible for the deductible.
+            Every rental car in Turkey must carry ZMSS, also called <em>Zorunlu Trafik Sigortas&#x131;</em> or compulsory third-party liability insurance, because it is required under the Highway Traffic Law (<em>Karayollar&#x131; Trafik Kanunu</em>) and enforced nationwide. The policy covers damage to other vehicles, property, and third-party bodily injury, while the renter still faces the rental company’s CDW or Kasko excess for damage to the rental car itself. Caveat: ZMSS does not pay for your own car’s damage, so a claim on a Fiat Linea or Citroen C3 can still leave you responsible for the deductible.
           </p>
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Off-road and unpaved-road clauses are high-risk</h3>
@@ -175,7 +175,7 @@ const TipsInsurance = () => {
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Airport pickup, terminal counters, and meet-and-greet</h3>
           <p className="text-gray-700 leading-relaxed">
-            At Dalaman Airport (DLM), some brands such as Avis, Europcar, Sixt, Enterprise, Budget, and Garenta operate desks in the terminal or arrivals hall, while local operators may use a meet-and-greet service with a name sign outside the terminal doors. A common setup is a shuttle to the rental counter or off-airport office, which can add 10&ndash;20 minutes to pickup time and may affect the amount of your preauthorisation. Caveat: the exact desk location and shuttle timing should be confirmed in the voucher because some smaller suppliers only hand over keys after a phone call on landing.
+            At Dalaman Airport (DLM), some brands such as Avis, Europcar, Sixt, Enterprise, Budget, and Garenta operate desks in the terminal or arrivals hall, while local operators may use a meet-and-greet service with a name sign outside the terminal doors. A common setup is a shuttle to the rental counter or off-airport office, which can add 10–20 minutes to pickup time and may affect the amount of your preauthorisation. Caveat: the exact desk location and shuttle timing should be confirmed in the voucher because some smaller suppliers only hand over keys after a phone call on landing.
           </p>
         </div>
       </Section>
@@ -188,22 +188,22 @@ const TipsInsurance = () => {
             <h2 className="text-3xl font-bold">Common Car Rental Scams in Turkey</h2>
           </div>
           <p className="text-gray-700 mb-6 leading-relaxed">
-            Fethiye, &Ouml;l&uuml;deniz, Ovac&#x131;k, Hisar&ouml;n&uuml;, and Dalaman have many reputable suppliers, but scam risk rises when the offer is unusually cheap or the counter pushes urgent add-ons. The safest approach is to compare the total cost for a Renault Clio, Fiat Egea Cross, or Hyundai i20 with the deposit amount, fuel policy, and written damage exclusions before signing.
+            Fethiye, Ölüdeniz, Ovac&#x131;k, Hisarönü, and Dalaman have many reputable suppliers, but scam risk rises when the offer is unusually cheap or the counter pushes urgent add-ons. The safest approach is to compare the total cost for a Renault Clio, Fiat Egea Cross, or Hyundai i20 with the deposit amount, fuel policy, and written damage exclusions before signing.
           </p>
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Fuel and deposit manipulation</h3>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            Some agencies deliver a car with less than a full tank and charge you for fuel at a premium rate, while others raise the preauthorisation unexpectedly at pickup. A realistic example is a Budget or Localrent quote at &euro;22/day with a &euro;300 hold versus a walk-in desk quote at &euro;19/day plus a &euro;700 hold and a &ldquo;mandatory&rdquo; fuel prepayment. Solution: insist on a full-to-full fuel policy, photograph the gauge and mileage, and ask the agent to state the exact preauthorisation amount before your card is inserted.
+            Some agencies deliver a car with less than a full tank and charge you for fuel at a premium rate, while others raise the preauthorisation unexpectedly at pickup. A realistic example is a Budget or Localrent quote at €22/day with a €300 hold versus a walk-in desk quote at €19/day plus a €700 hold and a “mandatory” fuel prepayment. Solution: insist on a full-to-full fuel policy, photograph the gauge and mileage, and ask the agent to state the exact preauthorisation amount before your card is inserted.
           </p>
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Insurance pressure at the rental counter</h3>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            A common upsell tactic is to say the card hold &ldquo;cannot pass&rdquo; unless you buy SCDW, FDW, or a zero excess package in cash, often for &euro;200&ndash;&euro;400 extra. In practice, many card declines are not real declines but temporary holds, 3D Secure issues, or international bank filters affecting the preauthorisation. Solution: use a backup card, ask the agent to retry once, and keep the written booking showing the included CDW or Kasko terms.
+            A common upsell tactic is to say the card hold “cannot pass” unless you buy SCDW, FDW, or a zero excess package in cash, often for €200–€400 extra. In practice, many card declines are not real declines but temporary holds, 3D Secure issues, or international bank filters affecting the preauthorisation. Solution: use a backup card, ask the agent to retry once, and keep the written booking showing the included CDW or Kasko terms.
           </p>
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Bait-and-switch vehicle changes</h3>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            A customer who booked a Fiat Egea or Renault Taliant may be told that the reserved class is unavailable and offered a more expensive Dacia Duster, Ford Focus, or Volkswagen Passat instead. The price difference can be &euro;10&ndash;&euro;25/day, which turns a low-cost booking into a materially different trip budget. Solution: request the same vehicle category, or accept an upgrade only if the contract states &ldquo;no additional charge.&rdquo;
+            A customer who booked a Fiat Egea or Renault Taliant may be told that the reserved class is unavailable and offered a more expensive Dacia Duster, Ford Focus, or Volkswagen Passat instead. The price difference can be €10–€25/day, which turns a low-cost booking into a materially different trip budget. Solution: request the same vehicle category, or accept an upgrade only if the contract states “no additional charge.”
           </p>
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Damage and toll overcharging</h3>
@@ -237,7 +237,7 @@ const TipsInsurance = () => {
             <h2 className="text-3xl font-bold">How to Verify a Legitimate Rental Company</h2>
           </div>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            Turkey does not publish a single public registry that covers every local office in Fethiye, &Ouml;l&uuml;deniz, G&ouml;cek, or Dalaman, so verification depends on documents, physical presence, and association membership. The most useful checks are a visible office license, a verifiable online footprint, and a clear rental contract that names the supplier, vehicle class, and insurance package.
+            Turkey does not publish a single public registry that covers every local office in Fethiye, Ölüdeniz, Göcek, or Dalaman, so verification depends on documents, physical presence, and association membership. The most useful checks are a visible office license, a verifiable online footprint, and a clear rental contract that names the supplier, vehicle class, and insurance package.
           </p>
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Check the office, license, and contract</h3>
@@ -245,9 +245,9 @@ const TipsInsurance = () => {
             A legitimate car hire office should display its <em>Oto Kiralama</em> business license, tax information, and contact details in the office or at the rental counter. For airport pickup, a real supplier usually names the terminal meeting point, arrivals hall location, or meet-and-greet procedure in writing, and the booking confirmation should match the company name on the car handover form. Caveat: a nice kiosk alone is not proof of legitimacy, so the contract must still show the exact fee, excess, and insurance terms.
           </p>
 
-          <h3 className="text-xl font-semibold mb-3 text-gray-800">Use TOKKDER, T&Uuml;RSAB, and vetted booking platforms</h3>
+          <h3 className="text-xl font-semibold mb-3 text-gray-800">Use TOKKDER, TÜRSAB, and vetted booking platforms</h3>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            TOKKDER, the Turkish rental association, is a useful quality signal because professional operators often follow its code of conduct, and aggregation platforms such as Enuygun, Yolcu360, and Obilet can reduce the risk of unvetted suppliers. If a company is linked to travel services, a T&Uuml;RSAB verification badge or QR code should resolve to the official tursab.org.tr domain. Caveat: membership or platform listing is a signal, not a guarantee, so you still need to verify the actual vehicle, deposit, and coverage on arrival.
+            TOKKDER, the Turkish rental association, is a useful quality signal because professional operators often follow its code of conduct, and aggregation platforms such as Enuygun, Yolcu360, and Obilet can reduce the risk of unvetted suppliers. If a company is linked to travel services, a TÜRSAB verification badge or QR code should resolve to the official tursab.org.tr domain. Caveat: membership or platform listing is a signal, not a guarantee, so you still need to verify the actual vehicle, deposit, and coverage on arrival.
           </p>
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Prefer brands with a published fleet and clear pricing</h3>
@@ -265,7 +265,7 @@ const TipsInsurance = () => {
             <h2 className="text-3xl font-bold">Traffic Rules &amp; Fines in Turkey</h2>
           </div>
           <p className="text-gray-700 mb-6 leading-relaxed">
-            Driving from &Ouml;l&uuml;deniz toward Fethiye, Kayak&ouml;y, &Ccedil;al&#x131;&#x15F; Beach, Tlos, Xanthos, Letoon, or Pamukkale means using roads where Turkish traffic law is actively enforced, especially on the D400 highway and around urban centers. The core rules are simple: drive on the right, overtake on the left, keep documents in the car, and assume speed cameras are active on intercity routes.
+            Driving from Ölüdeniz toward Fethiye, Kayaköy, Çal&#x131;&#x15F; Beach, Tlos, Xanthos, Letoon, or Pamukkale means using roads where Turkish traffic law is actively enforced, especially on the D400 highway and around urban centers. The core rules are simple: drive on the right, overtake on the left, keep documents in the car, and assume speed cameras are active on intercity routes.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="w-full border-collapse text-sm">
@@ -323,12 +323,12 @@ const TipsInsurance = () => {
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Speed limits are fixed by road type</h3>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            The common limits are 50 km/h in urban areas, 90 km/h on rural two-lane roads, and 120 km/h on motorways (<em>otoyol</em>), with local signage always overriding the default. On holiday routes between Fethiye and G&ouml;cek or toward Ka&#x15F; and Kalkan, temporary works zones and village entrances often lower the limit, so a Hyundai i20 or Opel Astra can receive a fine even when the driver feels &ldquo;close to the limit.&rdquo; Caveat: speed cameras and police checks can differ by municipality, so posted signs matter more than general averages.
+            The common limits are 50 km/h in urban areas, 90 km/h on rural two-lane roads, and 120 km/h on motorways (<em>otoyol</em>), with local signage always overriding the default. On holiday routes between Fethiye and Göcek or toward Ka&#x15F; and Kalkan, temporary works zones and village entrances often lower the limit, so a Hyundai i20 or Opel Astra can receive a fine even when the driver feels “close to the limit.” Caveat: speed cameras and police checks can differ by municipality, so posted signs matter more than general averages.
           </p>
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Alcohol, child seats, and fine payment</h3>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            A solo driver must stay under the legal BAC threshold of 0.05%, while any driver carrying passengers should assume zero tolerance in practice. Children under 12 years old, or under 135 cm and 36 kg, must use an appropriate child restraint in the back seat, which matters for family bookings in a Dacia Lodgy or Volkswagen Passat. Caveat: rental companies often pay traffic fines from the deposit to capture the 25% early-payment discount, then add an administration fee to the renter&rsquo;s bill.
+            A solo driver must stay under the legal BAC threshold of 0.05%, while any driver carrying passengers should assume zero tolerance in practice. Children under 12 years old, or under 135 cm and 36 kg, must use an appropriate child restraint in the back seat, which matters for family bookings in a Dacia Lodgy or Volkswagen Passat. Caveat: rental companies often pay traffic fines from the deposit to capture the 25% early-payment discount, then add an administration fee to the renter’s bill.
           </p>
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Emergency and enforcement basics</h3>
@@ -343,10 +343,10 @@ const TipsInsurance = () => {
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center gap-3 mb-4">
             <Car className="h-7 w-7 text-primary" />
-            <h2 className="text-3xl font-bold">Best Areas, Routes, and Car Types for &Ouml;l&uuml;deniz</h2>
+            <h2 className="text-3xl font-bold">Best Areas, Routes, and Car Types for Ölüdeniz</h2>
           </div>
           <p className="text-gray-700 mb-6 leading-relaxed">
-            &Ouml;l&uuml;deniz rental planning works best when you match the vehicle to the route, because coastal roads, mountain switchbacks, and village streets all create different risks. For beach-heavy itineraries around K&#x131;drak Beach, Blue Lagoon, Butterfly Valley, and Kabak Beach, a compact model such as a Kia Picanto, Renault Clio, Citroen C3, or Hyundai i20 can be the cheapest fit at &euro;18&ndash;&euro;28/day, while longer routes to Dalyan, K&ouml;yce&#x11F;iz, Pamukkale, or Ka&#x15F; often justify a larger car.
+            Ölüdeniz rental planning works best when you match the vehicle to the route, because coastal roads, mountain switchbacks, and village streets all create different risks. For beach-heavy itineraries around K&#x131;drak Beach, Blue Lagoon, Butterfly Valley, and Kabak Beach, a compact model such as a Kia Picanto, Renault Clio, Citroen C3, or Hyundai i20 can be the cheapest fit at €18–€28/day, while longer routes to Dalyan, Köyce&#x11F;iz, Pamukkale, or Ka&#x15F; often justify a larger car.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="w-full border-collapse text-sm">
@@ -360,34 +360,34 @@ const TipsInsurance = () => {
               </thead>
               <tbody>
                 <tr className="bg-white">
-                  <td className="p-3 border-b">Beach hops in &Ouml;l&uuml;deniz and Fethiye</td>
+                  <td className="p-3 border-b">Beach hops in Ölüdeniz and Fethiye</td>
                   <td className="p-3 border-b">Paved urban roads</td>
                   <td className="p-3 border-b">Kia Picanto, Renault Clio, Hyundai i20</td>
-                  <td className="p-3 border-b text-right">&euro;18&ndash;&euro;28/day</td>
+                  <td className="p-3 border-b text-right">€18–€28/day</td>
                 </tr>
                 <tr className="bg-[#F7F5F0]">
-                  <td className="p-3 border-b">Family travel to G&ouml;cek, Dalyan, K&ouml;yce&#x11F;iz</td>
+                  <td className="p-3 border-b">Family travel to Göcek, Dalyan, Köyce&#x11F;iz</td>
                   <td className="p-3 border-b">Mixed town and highway</td>
                   <td className="p-3 border-b">Fiat Egea, Fiat Egea Cross, Renault Taliant, Skoda Scala</td>
-                  <td className="p-3 border-b text-right">&euro;24&ndash;&euro;40/day</td>
+                  <td className="p-3 border-b text-right">€24–€40/day</td>
                 </tr>
                 <tr className="bg-white">
                   <td className="p-3 border-b">Mountain or rural access</td>
                   <td className="p-3 border-b">Steeper, narrower roads</td>
                   <td className="p-3 border-b">Dacia Duster, Nissan Qashqai, Ford Focus</td>
-                  <td className="p-3 border-b text-right">&euro;35&ndash;&euro;55/day</td>
+                  <td className="p-3 border-b text-right">€35–€55/day</td>
                 </tr>
                 <tr className="bg-[#F7F5F0]">
                   <td className="p-3 border-b">Small group or luggage-heavy trips</td>
                   <td className="p-3 border-b">Long-distance highway comfort</td>
                   <td className="p-3 border-b">Volkswagen Passat, Opel Astra, Dacia Lodgy</td>
-                  <td className="p-3 border-b text-right">&euro;40&ndash;&euro;70/day</td>
+                  <td className="p-3 border-b text-right">€40–€70/day</td>
                 </tr>
                 <tr className="bg-white">
                   <td className="p-3 border-b">Worksite or adventure use</td>
                   <td className="p-3 border-b">Utility-focused roads</td>
                   <td className="p-3 border-b">Toyota Hilux, Suzuki Samurai</td>
-                  <td className="p-3 border-b text-right">&euro;45&ndash;&euro;85/day</td>
+                  <td className="p-3 border-b text-right">€45–€85/day</td>
                 </tr>
               </tbody>
             </table>
@@ -395,12 +395,12 @@ const TipsInsurance = () => {
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Popular bases and day-trip clusters</h3>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            Travelers staying in &Ouml;l&uuml;deniz often choose pickups in Fethiye or Dalaman Airport (DLM), then drive the D400 to Hisar&ouml;n&uuml;, Ovac&#x131;k, Kayak&ouml;y, Gemiler Island, Faralya, and Babada&#x11F; viewpoints. Longer day trips can include Sakl&#x131;kent Gorge, Patara Beach, Tlos, Pinara, Xanthos, Letoon, &Uuml;z&uuml;ml&uuml;, and &Ccedil;al&#x131;&#x15F; Beach, with a second-day extension to Pamukkale or a coastal drive toward Ka&#x15F; and Kalkan. For lot-by-lot details, check our <Link to="/parking-fuel-guide/" className="text-primary underline hover:text-accent">parking and fuel guide</Link>. Caveat: road width, parking availability, and insurance exclusions matter more on rural segments than on main highways.
+            Travelers staying in Ölüdeniz often choose pickups in Fethiye or Dalaman Airport (DLM), then drive the D400 to Hisarönü, Ovac&#x131;k, Kayaköy, Gemiler Island, Faralya, and Babada&#x11F; viewpoints. Longer day trips can include Sakl&#x131;kent Gorge, Patara Beach, Tlos, Pinara, Xanthos, Letoon, Üzümlü, and Çal&#x131;&#x15F; Beach, with a second-day extension to Pamukkale or a coastal drive toward Ka&#x15F; and Kalkan. For lot-by-lot details, check our <Link to="/parking-fuel-guide/" className="text-primary underline hover:text-accent">parking and fuel guide</Link>. Caveat: road width, parking availability, and insurance exclusions matter more on rural segments than on main highways.
           </p>
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">When to choose a smaller or larger car</h3>
           <p className="text-gray-700 leading-relaxed">
-            A smaller car such as a Fiat Linea, Renault Symbol, or Kia Picanto is easier to park in Fethiye center and often has lower daily rates and deposit holds, which is useful if your total budget is under &euro;300. A larger option such as a Dacia Lodgy, Volkswagen Passat, or Toyota Hilux is more suitable if you plan to carry luggage, children, or sports gear on longer trips around Mu&#x11F;la Province. Caveat: bigger vehicles can cost 20%&ndash;40% more per day and may require a higher preauthorisation, especially in high season.
+            A smaller car such as a Fiat Linea, Renault Symbol, or Kia Picanto is easier to park in Fethiye center and often has lower daily rates and deposit holds, which is useful if your total budget is under €300. A larger option such as a Dacia Lodgy, Volkswagen Passat, or Toyota Hilux is more suitable if you plan to carry luggage, children, or sports gear on longer trips around Mu&#x11F;la Province. Caveat: bigger vehicles can cost 20%–40% more per day and may require a higher preauthorisation, especially in high season.
           </p>
         </div>
       </Section>
@@ -429,7 +429,7 @@ const TipsInsurance = () => {
         <div className="relative z-10 max-w-3xl mx-auto px-4 text-center text-white">
           <p className="text-xl mb-6">Know the rules, pick the right cover, and drive with confidence. Compare deals now.</p>
           <Link to="/#compare" className="inline-block bg-white text-primary font-semibold px-8 py-3 rounded-md hover:bg-gray-100 transition-colors">
-            Compare &Ouml;l&uuml;deniz Car Rental Deals
+            Compare Ölüdeniz Car Rental Deals
           </Link>
         </div>
       </section>

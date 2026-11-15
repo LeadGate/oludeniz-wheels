@@ -97,9 +97,9 @@ const Index = () => {
         <img src={heroOludenizLagoon} alt="Aerial view of Ölüdeniz Blue Lagoon and turquoise coastline" className="absolute inset-0 w-full h-full object-cover" loading="eager" fetchpriority="high" />
         <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/75 to-primary/50" />
         <div className="relative z-10 max-w-4xl mx-auto px-4 py-16 text-center text-white">
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">Rent a Car in &Ouml;l&uuml;deniz &mdash; Compare Local Deals from &euro;12/Day</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6">Rent a Car in Ölüdeniz — Compare Local Deals from €12/Day</h1>
           <p className="text-lg md:text-xl leading-relaxed mb-8 text-white/90">
-            Live rate check, 6 July 2026: 12 cars bookable for &Ouml;l&uuml;deniz across 8 models, from a Fiat Egea at &euro;43.56/day (&euro;62.89/day median). The &euro;12/day headline is the advance-booking economy rate &mdash; by early July the same-day market opens three times higher, so reserve ahead. Dalaman Airport pickup is 60 km away on the D400.
+            Live rate check, 6 July 2026: 12 cars bookable for Ölüdeniz across 8 models, from a Fiat Egea at €43.56/day (€62.89/day median). The €12/day headline is the advance-booking economy rate — by early July the same-day market opens three times higher, so reserve ahead. Dalaman Airport pickup is 60 km away on the D400.
           </p>
           <a href="#compare" className="inline-block bg-accent text-accent-foreground font-semibold px-8 py-3 rounded-md hover:bg-accent/90 transition-colors">
             Compare Car Rental Deals
@@ -117,16 +117,16 @@ const Index = () => {
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center gap-3 mb-4">
             <Car className="h-7 w-7 text-primary" />
-            <h2 className="text-3xl font-bold">Why Rent a Car in &Ouml;l&uuml;deniz?</h2>
+            <h2 className="text-3xl font-bold">Why Rent a Car in Ölüdeniz?</h2>
           </div>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            &Ouml;l&uuml;deniz is best known for the <strong>Blue Lagoon</strong>, <strong>Babada&#x11F;</strong>, and beach access, but the resort core has narrow streets, limited parking, and busy summer traffic. In peak months such as July and August, public parking around the beach can cost roughly <strong>500&ndash;650 TL per day</strong>, so a rental car is often cheaper than repeated taxi transfers if you plan more than one day trip. A car also gives you direct access to the <strong>Lycian Coast</strong> and the <strong>Turkish Aegean</strong> countryside, including mountain roads toward <strong>Faralya</strong>, <strong>Kabak Beach</strong>, and <strong>&Uuml;z&uuml;ml&uuml;</strong>.
+            Ölüdeniz is best known for the <strong>Blue Lagoon</strong>, <strong>Babada&#x11F;</strong>, and beach access, but the resort core has narrow streets, limited parking, and busy summer traffic. In peak months such as July and August, public parking around the beach can cost roughly <strong>500–650 TL per day</strong>, so a rental car is often cheaper than repeated taxi transfers if you plan more than one day trip. A car also gives you direct access to the <strong>Lycian Coast</strong> and the <strong>Turkish Aegean</strong> countryside, including mountain roads toward <strong>Faralya</strong>, <strong>Kabak Beach</strong>, and <strong>Üzümlü</strong>.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            A practical example is the route structure around &Ouml;l&uuml;deniz: <strong>Kayak&ouml;y</strong> is about <strong>10 km</strong> away, <strong>Sakl&#x131;kent Gorge</strong> is roughly <strong>50 km</strong>, and <strong>Patara Beach</strong> is around <strong>70 km</strong> from the resort. That means a single rental vehicle can cover beach time, ruins, and mountain viewpoints in one day without waiting for multiple buses. For travelers staying in <strong>Ovac&#x131;k</strong> or <strong>Hisar&ouml;n&uuml;</strong>, the driving pattern is even easier because both areas sit slightly inland with better parking and faster access to the <strong>D400 highway</strong>.
+            A practical example is the route structure around Ölüdeniz: <strong>Kayaköy</strong> is about <strong>10 km</strong> away, <strong>Sakl&#x131;kent Gorge</strong> is roughly <strong>50 km</strong>, and <strong>Patara Beach</strong> is around <strong>70 km</strong> from the resort. That means a single rental vehicle can cover beach time, ruins, and mountain viewpoints in one day without waiting for multiple buses. For travelers staying in <strong>Ovac&#x131;k</strong> or <strong>Hisarönü</strong>, the driving pattern is even easier because both areas sit slightly inland with better parking and faster access to the <strong>D400 highway</strong>.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            Local transport still has a role. The dolmu&#x15F; between <strong>Fethiye</strong> and <strong>&Ouml;l&uuml;deniz</strong> is useful for short transfers, but the same minibus network does not reliably serve remote trailheads, the <strong>Butterfly Valley</strong> landing area, or the boat points used for <strong>Gemiler Island</strong>. For a multi-stop itinerary that includes <strong>Tlos</strong>, <strong>Pinara</strong>, <strong>Xanthos</strong>, or <strong>Letoon</strong>, a car gives you a fixed schedule and a usable trunk for water shoes, beach gear, and groceries. See our <Link to="/scenic-drives-from-oludeniz/" className="text-primary underline hover:text-accent">scenic drives and day trip routes</Link> for detailed itineraries.
+            Local transport still has a role. The dolmu&#x15F; between <strong>Fethiye</strong> and <strong>Ölüdeniz</strong> is useful for short transfers, but the same minibus network does not reliably serve remote trailheads, the <strong>Butterfly Valley</strong> landing area, or the boat points used for <strong>Gemiler Island</strong>. For a multi-stop itinerary that includes <strong>Tlos</strong>, <strong>Pinara</strong>, <strong>Xanthos</strong>, or <strong>Letoon</strong>, a car gives you a fixed schedule and a usable trunk for water shoes, beach gear, and groceries. See our <Link to="/scenic-drives-from-oludeniz/" className="text-primary underline hover:text-accent">scenic drives and day trip routes</Link> for detailed itineraries.
           </p>
         </div>
       </Section>
@@ -136,10 +136,10 @@ const Index = () => {
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center gap-3 mb-4">
             <DollarSign className="h-7 w-7 text-primary" />
-            <h2 className="text-3xl font-bold">&Ouml;l&uuml;deniz Car Rental Prices and Car Classes</h2>
+            <h2 className="text-3xl font-bold">Ölüdeniz Car Rental Prices and Car Classes</h2>
           </div>
           <p className="text-gray-700 mb-6 leading-relaxed">
-            The 2026 pricing picture in &Ouml;l&uuml;deniz depends on transmission, season, and insurance level. For a standard quote, many local providers show <strong>Fiat Egea</strong> or <strong>Renault Clio</strong> at about <strong>&euro;12&ndash;&euro;18/day</strong> when booked well in advance, while compact automatics such as <strong>Hyundai i20</strong> or <strong>Citroen C3</strong> often price closer to <strong>&euro;20&ndash;&euro;30/day</strong> in summer. Late bookers pay far more: a live 6 July 2026 check showed the same-day Egea rate at <strong>&euro;43.56/day</strong>, with the market median at &euro;62.89/day. Larger models like <strong>Dacia Duster</strong>, <strong>Nissan Qashqai</strong>, <strong>Ford Focus</strong>, or <strong>Volkswagen Passat</strong> cost more because they are limited in supply and are often booked first.
+            The 2026 pricing picture in Ölüdeniz depends on transmission, season, and insurance level. For a standard quote, many local providers show <strong>Fiat Egea</strong> or <strong>Renault Clio</strong> at about <strong>€12–€18/day</strong> when booked well in advance, while compact automatics such as <strong>Hyundai i20</strong> or <strong>Citroen C3</strong> often price closer to <strong>€20–€30/day</strong> in summer. Late bookers pay far more: a live 6 July 2026 check showed the same-day Egea rate at <strong>€43.56/day</strong>, with the market median at €62.89/day. Larger models like <strong>Dacia Duster</strong>, <strong>Nissan Qashqai</strong>, <strong>Ford Focus</strong>, or <strong>Volkswagen Passat</strong> cost more because they are limited in supply and are often booked first.
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -156,35 +156,35 @@ const Index = () => {
                 <tr className="bg-white">
                   <td className="p-3 font-semibold border-b">Economy manual</td>
                   <td className="p-3 border-b">Fiat Egea, Renault Clio, Fiat Linea</td>
-                  <td className="p-3 border-b text-right">&euro;12&ndash;&euro;18/day</td>
+                  <td className="p-3 border-b text-right">€12–€18/day</td>
                   <td className="p-3 border-b">Couples, short stays</td>
                   <td className="p-3 border-b">Usually includes CDW with a deductible/franchise</td>
                 </tr>
                 <tr className="bg-[#F7F5F0]">
                   <td className="p-3 font-semibold border-b">Compact automatic</td>
                   <td className="p-3 border-b">Hyundai i20, Renault Taliant, Citroen C3</td>
-                  <td className="p-3 border-b text-right">&euro;20&ndash;&euro;30/day</td>
+                  <td className="p-3 border-b text-right">€20–€30/day</td>
                   <td className="p-3 border-b">First-time drivers, easier hill starts</td>
                   <td className="p-3 border-b">Ask if SCDW or zero excess is available</td>
                 </tr>
                 <tr className="bg-white">
                   <td className="p-3 font-semibold border-b">Small SUV</td>
                   <td className="p-3 border-b">Dacia Duster, Hyundai Bayon, Skoda Scala, Opel Astra</td>
-                  <td className="p-3 border-b text-right">&euro;28&ndash;&euro;45/day</td>
+                  <td className="p-3 border-b text-right">€28–€45/day</td>
                   <td className="p-3 border-b">Rougher access roads, luggage</td>
                   <td className="p-3 border-b">Check for full coverage or Kasko wording</td>
                 </tr>
                 <tr className="bg-[#F7F5F0]">
                   <td className="p-3 font-semibold border-b">7-seater / family</td>
                   <td className="p-3 border-b">Dacia Lodgy, Toyota Hilux</td>
-                  <td className="p-3 border-b text-right">&euro;40&ndash;&euro;70/day</td>
+                  <td className="p-3 border-b text-right">€40–€70/day</td>
                   <td className="p-3 border-b">Families, groups</td>
                   <td className="p-3 border-b">Higher deposit and higher excess are common</td>
                 </tr>
                 <tr className="bg-white">
                   <td className="p-3 font-semibold border-b">Premium / business</td>
                   <td className="p-3 border-b">Volkswagen Passat, Opel Insignia</td>
-                  <td className="p-3 border-b text-right">&euro;50+/day</td>
+                  <td className="p-3 border-b text-right">€50+/day</td>
                   <td className="p-3 border-b">Comfort, longer drives</td>
                   <td className="p-3 border-b">Confirm whether FDW is truly included</td>
                 </tr>
@@ -195,7 +195,7 @@ const Index = () => {
             The local fleet in Mu&#x11F;la Province is still heavily manual, and many manual cars are diesel. That means an automatic <strong>Renault Symbol</strong> or <strong>Renault Taliant</strong> may disappear from inventory weeks earlier than a manual <strong>Fiat Egea Cross</strong> or <strong>Hyundai i20</strong>. If you need an automatic, book early and compare the stated <strong>excess/deductible</strong> because a cheaper daily rate can hide a larger deductible at pickup.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            A useful rule for comparison is this: a quote with <strong>CDW</strong> and a <strong>&euro;500 franchise</strong> is not the same as a quote with <strong>SCDW</strong> and <strong>zero excess</strong>. The first quote may be cheaper upfront, but the second quote reduces your financial exposure if you damage the car. Always confirm whether the rental desk requires a <strong>preauthorisation</strong> on your card and whether the blocked amount changes for premium vehicles.
+            A useful rule for comparison is this: a quote with <strong>CDW</strong> and a <strong>€500 franchise</strong> is not the same as a quote with <strong>SCDW</strong> and <strong>zero excess</strong>. The first quote may be cheaper upfront, but the second quote reduces your financial exposure if you damage the car. Always confirm whether the rental desk requires a <strong>preauthorisation</strong> on your card and whether the blocked amount changes for premium vehicles.
           </p>
         </div>
       </Section>
@@ -205,24 +205,24 @@ const Index = () => {
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center gap-3 mb-4">
             <Plane className="h-7 w-7 text-primary" />
-            <h2 className="text-3xl font-bold">Dalaman Airport to &Ouml;l&uuml;deniz: Pickup, Route, and Insurance</h2>
+            <h2 className="text-3xl font-bold">Dalaman Airport to Ölüdeniz: Pickup, Route, and Insurance</h2>
           </div>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            <strong>Dalaman Airport (DLM)</strong> is the main gateway for &Ouml;l&uuml;deniz, and the drive to the resort is usually <strong>60 km</strong> and about <strong>75&ndash;90 minutes</strong> on the <strong>D400 highway</strong>. The route is scenic, especially once you leave the airport zone and start climbing past the coastal hills toward the <strong>Turkish Aegean</strong> side roads. For most arrivals, a direct airport pickup is the simplest option because it removes the need for a separate taxi or shuttle.
+            <strong>Dalaman Airport (DLM)</strong> is the main gateway for Ölüdeniz, and the drive to the resort is usually <strong>60 km</strong> and about <strong>75–90 minutes</strong> on the <strong>D400 highway</strong>. The route is scenic, especially once you leave the airport zone and start climbing past the coastal hills toward the <strong>Turkish Aegean</strong> side roads. For most arrivals, a direct airport pickup is the simplest option because it removes the need for a separate taxi or shuttle.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
             At <strong>Dalaman Airport</strong>, the main international brands such as <strong>Sixt</strong>, <strong>Enterprise</strong>, <strong>Avis</strong>, <strong>Europcar</strong>, and <strong>Budget</strong> normally operate from the <strong>terminal</strong> area or from a nearby <strong>rental counter</strong> arrangement. Many local companies, including <strong>Dalaman Car Hire</strong>, <strong>Marin Rent a Car</strong>, <strong>Yelken Rent a Car</strong>, <strong>Fethiye Lovers</strong>, <strong>Cizgi Rent a Car</strong>, <strong>Babadan Rent a Car</strong>, and <strong>Localrent</strong> partners, use <strong>meet-and-greet</strong> service instead: a staff member waits in the <strong>arrivals hall</strong> with a <strong>name sign</strong> and escorts you to the car park.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            For paperwork, expect a security <strong>preauthorisation</strong> or deposit block on a credit card. Typical blocks are about <strong>&euro;120</strong> for economy cars, <strong>&euro;150</strong> for intermediate cars, <strong>&euro;200</strong> for full-size cars, and <strong>&euro;250</strong> for premium cars, although some agencies increase the block for a <strong>Volkswagen Passat</strong> or <strong>Toyota Hilux</strong>. The standard liability layer is usually <strong>Zorunlu Trafik Sigortas&#x131; (ZMSS)</strong>, which covers <strong>third-party liability</strong>, while collision protection may be sold as <strong>CDW</strong>, <strong>SCDW</strong>, <strong>FDW</strong>, <strong>Kasko</strong>, or a &ldquo;full coverage&rdquo; package.
+            For paperwork, expect a security <strong>preauthorisation</strong> or deposit block on a credit card. Typical blocks are about <strong>€120</strong> for economy cars, <strong>€150</strong> for intermediate cars, <strong>€200</strong> for full-size cars, and <strong>€250</strong> for premium cars, although some agencies increase the block for a <strong>Volkswagen Passat</strong> or <strong>Toyota Hilux</strong>. The standard liability layer is usually <strong>Zorunlu Trafik Sigortas&#x131; (ZMSS)</strong>, which covers <strong>third-party liability</strong>, while collision protection may be sold as <strong>CDW</strong>, <strong>SCDW</strong>, <strong>FDW</strong>, <strong>Kasko</strong>, or a “full coverage” package.
           </p>
           <WarningBox>
             <p className="text-gray-700">
-              &ldquo;Full coverage&rdquo; does not always mean <strong>zero excess</strong>. Some offers still keep a small <strong>muafiyet</strong> or deductible for tires, glass, mirrors, or undercarriage damage. If your route includes rougher roads toward <strong>Faralya</strong>, <strong>Kabak Beach</strong>, or the higher road to <strong>Babada&#x11F; Mountain</strong>, ask for written confirmation of which parts are included in the cover. Our <Link to="/rental-tips-insurance/" className="text-primary underline hover:text-accent">insurance and rental tips guide</Link> breaks down every coverage type.
+              “Full coverage” does not always mean <strong>zero excess</strong>. Some offers still keep a small <strong>muafiyet</strong> or deductible for tires, glass, mirrors, or undercarriage damage. If your route includes rougher roads toward <strong>Faralya</strong>, <strong>Kabak Beach</strong>, or the higher road to <strong>Babada&#x11F; Mountain</strong>, ask for written confirmation of which parts are included in the cover. Our <Link to="/rental-tips-insurance/" className="text-primary underline hover:text-accent">insurance and rental tips guide</Link> breaks down every coverage type.
             </p>
           </WarningBox>
           <p className="text-gray-700 mt-4 leading-relaxed">
-            If you want to avoid the tunnel toll, there is also a free mountain alternative to the <strong>G&ouml;cek Tunnel</strong> on the airport corridor. That road adds time but gives access to wider views over <strong>G&ouml;cek</strong>, <strong>Dalyan</strong>, and the surrounding Mu&#x11F;la Province landscape. For the full airport pickup guide, see <Link to="/dalaman-airport-car-rental/" className="text-primary underline hover:text-primary/80">Dalaman Airport Car Rental &mdash; Pickup Guide</Link>.
+            If you want to avoid the tunnel toll, there is also a free mountain alternative to the <strong>Göcek Tunnel</strong> on the airport corridor. That road adds time but gives access to wider views over <strong>Göcek</strong>, <strong>Dalyan</strong>, and the surrounding Mu&#x11F;la Province landscape. For the full airport pickup guide, see <Link to="/dalaman-airport-car-rental/" className="text-primary underline hover:text-primary/80">Dalaman Airport Car Rental — Pickup Guide</Link>.
           </p>
         </div>
       </Section>
@@ -242,10 +242,10 @@ const Index = () => {
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center gap-3 mb-4">
             <Building2 className="h-7 w-7 text-primary" />
-            <h2 className="text-3xl font-bold">Local Rental Companies in and Around &Ouml;l&uuml;deniz</h2>
+            <h2 className="text-3xl font-bold">Local Rental Companies in and Around Ölüdeniz</h2>
           </div>
           <p className="text-gray-700 mb-6 leading-relaxed">
-            The &Ouml;l&uuml;deniz area contains both international desks and strong local operators, and the best choice depends on whether you value brand recognition, hotel delivery, or flexible pricing. Local companies often win on response speed and delivery options, while global brands may be easier for travelers who want a standardized counter process at the airport.
+            The Ölüdeniz area contains both international desks and strong local operators, and the best choice depends on whether you value brand recognition, hotel delivery, or flexible pricing. Local companies often win on response speed and delivery options, while global brands may be easier for travelers who want a standardized counter process at the airport.
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -261,7 +261,7 @@ const Index = () => {
                 <tr className="bg-white">
                   <td className="p-3 font-semibold border-b">Fethiye Lovers</td>
                   <td className="p-3 border-b">Local reputation</td>
-                  <td className="p-3 border-b">Often cited by repeat visitors for service in Fethiye and &Ouml;l&uuml;deniz</td>
+                  <td className="p-3 border-b">Often cited by repeat visitors for service in Fethiye and Ölüdeniz</td>
                   <td className="p-3 border-b">Long-running local presence</td>
                 </tr>
                 <tr className="bg-[#F7F5F0]">
@@ -289,7 +289,7 @@ const Index = () => {
                   <td className="p-3 border-b">Local airport logistics</td>
                 </tr>
                 <tr className="bg-[#F7F5F0]">
-                  <td className="p-3 font-semibold border-b">Turun&ccedil; Rent a Car</td>
+                  <td className="p-3 font-semibold border-b">Turunç Rent a Car</td>
                   <td className="p-3 border-b">Workshop support</td>
                   <td className="p-3 border-b">Fleet maintenance partnership with Euromaster</td>
                   <td className="p-3 border-b">Physical office in Fethiye</td>
@@ -310,10 +310,10 @@ const Index = () => {
             </table>
           </div>
           <p className="text-gray-700 mt-4 mb-4 leading-relaxed">
-            A good comparison criterion is not just the company name but the exact value chain: <strong>daily rate</strong>, <strong>deposit</strong>, <strong>insurance wording</strong>, <strong>pickup method</strong>, and <strong>fuel policy</strong>. For example, one agency may quote <strong>&euro;15/day</strong> for a <strong>Fiat Egea</strong> with <strong>CDW</strong> but a <strong>&euro;500 franchise</strong>, while another may quote <strong>&euro;20/day</strong> with <strong>SCDW</strong> and a lower block on the card. That difference is more important than a generic &ldquo;best price&rdquo; label.
+            A good comparison criterion is not just the company name but the exact value chain: <strong>daily rate</strong>, <strong>deposit</strong>, <strong>insurance wording</strong>, <strong>pickup method</strong>, and <strong>fuel policy</strong>. For example, one agency may quote <strong>€15/day</strong> for a <strong>Fiat Egea</strong> with <strong>CDW</strong> but a <strong>€500 franchise</strong>, while another may quote <strong>€20/day</strong> with <strong>SCDW</strong> and a lower block on the card. That difference is more important than a generic “best price” label.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            Many local firms also support hotel or villa delivery to <strong>&Ouml;l&uuml;deniz</strong>, <strong>Hisar&ouml;n&uuml;</strong>, <strong>Ovac&#x131;k</strong>, <strong>Fethiye</strong>, and <strong>&Ccedil;al&#x131;&#x15F; Beach</strong>. If you are staying in a villa near <strong>Babada&#x11F; Mountain</strong> or in the upper road zone toward <strong>Faralya</strong>, confirm whether delivery is included or whether a small transfer fee applies.
+            Many local firms also support hotel or villa delivery to <strong>Ölüdeniz</strong>, <strong>Hisarönü</strong>, <strong>Ovac&#x131;k</strong>, <strong>Fethiye</strong>, and <strong>Çal&#x131;&#x15F; Beach</strong>. If you are staying in a villa near <strong>Babada&#x11F; Mountain</strong> or in the upper road zone toward <strong>Faralya</strong>, confirm whether delivery is included or whether a small transfer fee applies.
           </p>
         </div>
       </Section>
@@ -323,10 +323,10 @@ const Index = () => {
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center gap-3 mb-4">
             <MapPin className="h-7 w-7 text-primary" />
-            <h2 className="text-3xl font-bold">Best Day Trips from &Ouml;l&uuml;deniz by Car</h2>
+            <h2 className="text-3xl font-bold">Best Day Trips from Ölüdeniz by Car</h2>
           </div>
           <p className="text-gray-700 mb-6 leading-relaxed">
-            A rental car turns &Ouml;l&uuml;deniz into a simple base for archaeology, beaches, and mountain scenery. The table below uses approximate 2026 drive times from central <strong>&Ouml;l&uuml;deniz</strong> or <strong>Ovac&#x131;k</strong>, so you can judge which places fit a half-day or full-day plan.
+            A rental car turns Ölüdeniz into a simple base for archaeology, beaches, and mountain scenery. The table below uses approximate 2026 drive times from central <strong>Ölüdeniz</strong> or <strong>Ovac&#x131;k</strong>, so you can judge which places fit a half-day or full-day plan.
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -340,7 +340,7 @@ const Index = () => {
               </thead>
               <tbody>
                 <tr className="bg-white">
-                  <td className="p-3 border-b">Kayak&ouml;y</td>
+                  <td className="p-3 border-b">Kayaköy</td>
                   <td className="p-3 border-b">10 km / 15 min</td>
                   <td className="p-3 border-b">Abandoned stone houses and churches</td>
                   <td className="p-3 border-b">Entry to the main ruins is about 100 TL</td>
@@ -372,7 +372,7 @@ const Index = () => {
                 <tr className="bg-[#F7F5F0]">
                   <td className="p-3 border-b">Gemiler Island</td>
                   <td className="p-3 border-b">15 km / 25 min</td>
-                  <td className="p-3 border-b">Boat launch near Kayak&ouml;y</td>
+                  <td className="p-3 border-b">Boat launch near Kayaköy</td>
                   <td className="p-3 border-b">Parking is limited near the launch</td>
                 </tr>
                 <tr className="bg-white">
@@ -389,7 +389,7 @@ const Index = () => {
                 </tr>
                 <tr className="bg-white">
                   <td className="p-3 border-b">Xanthos and Letoon</td>
-                  <td className="p-3 border-b">95&ndash;105 km / 1 hr 40 min</td>
+                  <td className="p-3 border-b">95–105 km / 1 hr 40 min</td>
                   <td className="p-3 border-b">Major Lycian sites</td>
                   <td className="p-3 border-b">UNESCO-linked archaeology and easy parking</td>
                 </tr>
@@ -406,25 +406,25 @@ const Index = () => {
                   <td className="p-3 border-b">Small parking area can fill in summer</td>
                 </tr>
                 <tr className="bg-[#F7F5F0]">
-                  <td className="p-3 border-b">G&ouml;cek</td>
+                  <td className="p-3 border-b">Göcek</td>
                   <td className="p-3 border-b">35 km / 45 min</td>
                   <td className="p-3 border-b">Marina town and coves</td>
                   <td className="p-3 border-b">Good stop on the D400 highway</td>
                 </tr>
                 <tr className="bg-white">
-                  <td className="p-3 border-b">Dalyan and K&ouml;yce&#x11F;iz</td>
-                  <td className="p-3 border-b">95&ndash;110 km / 1 hr 30 min</td>
+                  <td className="p-3 border-b">Dalyan and Köyce&#x11F;iz</td>
+                  <td className="p-3 border-b">95–110 km / 1 hr 30 min</td>
                   <td className="p-3 border-b">River scenery and lakes</td>
                   <td className="p-3 border-b">Best for a full-day loop</td>
                 </tr>
                 <tr className="bg-[#F7F5F0]">
                   <td className="p-3 border-b">Faralya and Kabak Beach</td>
-                  <td className="p-3 border-b">25&ndash;30 km / 45&ndash;60 min</td>
+                  <td className="p-3 border-b">25–30 km / 45–60 min</td>
                   <td className="p-3 border-b">Clifftop views and nature</td>
                   <td className="p-3 border-b">Steep roads require careful driving</td>
                 </tr>
                 <tr className="bg-white">
-                  <td className="p-3 border-b">&Uuml;z&uuml;ml&uuml;</td>
+                  <td className="p-3 border-b">Üzümlü</td>
                   <td className="p-3 border-b">45 km / 55 min</td>
                   <td className="p-3 border-b">Village atmosphere and lunch stop</td>
                   <td className="p-3 border-b">Less crowded than coastal stops</td>
@@ -433,7 +433,7 @@ const Index = () => {
             </table>
           </div>
           <p className="text-gray-700 mt-4 leading-relaxed">
-            If your goal is pure beach time, <strong>&Ccedil;al&#x131;&#x15F; Beach</strong> can work as a calmer seaside base for a half-day detour, while <strong>Blue Lagoon</strong> remains the iconic &Ouml;l&uuml;deniz stop. If your goal is ancient history, combine <strong>Tlos</strong>, <strong>Pinara</strong>, <strong>Xanthos</strong>, and <strong>Letoon</strong> into one route so you make efficient use of fuel and time — our <Link to="/scenic-drives-from-oludeniz/" className="text-primary underline hover:text-accent">scenic drives guide</Link> maps out each loop. If your goal is scenery, the coastal road toward <strong>Faralya</strong>, <strong>Kabak Beach</strong>, and the <strong>Butterfly Valley</strong> viewpoint gives some of the best cliff-and-sea photography in Mu&#x11F;la Province.
+            If your goal is pure beach time, <strong>Çal&#x131;&#x15F; Beach</strong> can work as a calmer seaside base for a half-day detour, while <strong>Blue Lagoon</strong> remains the iconic Ölüdeniz stop. If your goal is ancient history, combine <strong>Tlos</strong>, <strong>Pinara</strong>, <strong>Xanthos</strong>, and <strong>Letoon</strong> into one route so you make efficient use of fuel and time — our <Link to="/scenic-drives-from-oludeniz/" className="text-primary underline hover:text-accent">scenic drives guide</Link> maps out each loop. If your goal is scenery, the coastal road toward <strong>Faralya</strong>, <strong>Kabak Beach</strong>, and the <strong>Butterfly Valley</strong> viewpoint gives some of the best cliff-and-sea photography in Mu&#x11F;la Province.
           </p>
         </div>
       </Section>

@@ -86,9 +86,9 @@ const ScenicDrives = () => {
         <img src={heroScenicDrive} alt="Scenic coastal road along the Lycian Coast near Ölüdeniz with turquoise sea views" className="absolute inset-0 w-full h-full object-cover" loading="eager" fetchpriority="high" />
         <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/75 to-primary/50" />
         <div className="relative z-10 max-w-4xl mx-auto px-4 py-16 text-center text-white">
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">Best Scenic Drives &amp; Day Trips from &Ouml;l&uuml;deniz by Car</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6">Best Scenic Drives &amp; Day Trips from Ölüdeniz by Car</h1>
           <p className="text-lg md:text-xl leading-relaxed text-white/90">
-            &Ouml;l&uuml;deniz day trips by car are best planned around three facts: most roads are paved, the D400 highway connects the main coastal destinations, and unpaved tracks usually fall outside rental insurance cover. This guide focuses on practical routes from &Ouml;l&uuml;deniz, with route distances, driving times, vehicle advice, and insurance notes for standard rentals such as Fiat Egea, Renault Clio, Hyundai i20, and Dacia Duster.
+            Ölüdeniz day trips by car are best planned around three facts: most roads are paved, the D400 highway connects the main coastal destinations, and unpaved tracks usually fall outside rental insurance cover. This guide focuses on practical routes from Ölüdeniz, with route distances, driving times, vehicle advice, and insurance notes for standard rentals such as Fiat Egea, Renault Clio, Hyundai i20, and Dacia Duster.
           </p>
         </div>
       </section>
@@ -103,7 +103,7 @@ const ScenicDrives = () => {
       <Section>
         <div className="max-w-5xl mx-auto">
           <p className="text-gray-700 leading-relaxed">
-            Local drivers and rental desks at <strong>Dalaman Airport (DLM)</strong> routinely steer visitors toward the same core excursions: the Kabak Coast Road, the Tlos&ndash;Sakl&#x131;kent&ndash;Pinara loop, Kayak&ouml;y and Gemiler Island, and the D400 run to Ka&#x15F;, Kalkan, Xanthos, and Patara Beach. If you want one takeaway, it is this: choose paved roads, confirm your CDW or SCDW terms, and avoid dirt descents that can trigger excess/deductible charges or a franchise under your contract.
+            Local drivers and rental desks at <strong>Dalaman Airport (DLM)</strong> routinely steer visitors toward the same core excursions: the Kabak Coast Road, the Tlos–Sakl&#x131;kent–Pinara loop, Kayaköy and Gemiler Island, and the D400 run to Ka&#x15F;, Kalkan, Xanthos, and Patara Beach. If you want one takeaway, it is this: choose paved roads, confirm your CDW or SCDW terms, and avoid dirt descents that can trigger excess/deductible charges or a franchise under your contract.
           </p>
         </div>
       </Section>
@@ -113,13 +113,13 @@ const ScenicDrives = () => {
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center gap-3 mb-4">
             <Route className="h-7 w-7 text-primary" />
-            <h2 className="text-3xl font-bold">Kabak Coast Road &mdash; &Ouml;l&uuml;deniz&rsquo;s Most Dramatic Drive</h2>
+            <h2 className="text-3xl font-bold">Kabak Coast Road — Ölüdeniz’s Most Dramatic Drive</h2>
           </div>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            The Kabak Coast Road is the most scenic short drive from &Ouml;l&uuml;deniz, with cliff views over the Lycian Coast, Butterfly Valley (Kelebekler Vadisi), and Kabak Beach.
+            The Kabak Coast Road is the most scenic short drive from Ölüdeniz, with cliff views over the Lycian Coast, Butterfly Valley (Kelebekler Vadisi), and Kabak Beach.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            <strong>Route, distance, and driving time:</strong> Start at the &Ouml;l&uuml;deniz roundabout, pass the Blue Lagoon turnoff, then climb toward K&#x131;drak Beach and Faralya before ending at Kabak village; the one-way distance is about 14 km and the drive takes 30&ndash;40 minutes without stops. Along the route, the road is fully asphalted to Kabak village, but it is narrow, winding, and exposed in places with no guardrails.
+            <strong>Route, distance, and driving time:</strong> Start at the Ölüdeniz roundabout, pass the Blue Lagoon turnoff, then climb toward K&#x131;drak Beach and Faralya before ending at Kabak village; the one-way distance is about 14 km and the drive takes 30–40 minutes without stops. Along the route, the road is fully asphalted to Kabak village, but it is narrow, winding, and exposed in places with no guardrails.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
             <strong>Vehicle and access notes:</strong> A standard car such as a Fiat Egea, Renault Symbol, or Hyundai Bayon is suitable to Kabak village, while the final 1 km down to Kabak Beach is a steep dirt track that requires a 4WD such as a Dacia Duster or Toyota Hilux. Local shuttle trucks are used for the beach descent, and summer weekend traffic can be heavy on Bayram holidays.
@@ -130,7 +130,7 @@ const ScenicDrives = () => {
             </p>
           </WarningBox>
           <p className="text-gray-700 mt-4 leading-relaxed">
-            <strong>Useful stop points:</strong> The Butterfly Valley overlook offers a safe pull-off with a direct view into the valley, the first ascent above &Ouml;l&uuml;deniz gives a wide panorama of Belcek&#x131;z Beach, and Olive Garden Terrace in Kabak village is a practical lunch stop with sea views.
+            <strong>Useful stop points:</strong> The Butterfly Valley overlook offers a safe pull-off with a direct view into the valley, the first ascent above Ölüdeniz gives a wide panorama of Belcek&#x131;z Beach, and Olive Garden Terrace in Kabak village is a practical lunch stop with sea views.
           </p>
         </div>
       </Section>
@@ -140,19 +140,19 @@ const ScenicDrives = () => {
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center gap-3 mb-4">
             <Compass className="h-7 w-7 text-primary" />
-            <h2 className="text-3xl font-bold">Tlos&ndash;Sakl&#x131;kent&ndash;Pinara Ancient Cities Loop</h2>
+            <h2 className="text-3xl font-bold">Tlos–Sakl&#x131;kent–Pinara Ancient Cities Loop</h2>
           </div>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            The Tlos&ndash;Sakl&#x131;kent&ndash;Pinara loop is the best full-day cultural drive from &Ouml;l&uuml;deniz, combining the D400 highway, mountain roads, and three major Lycian sites in one route.
+            The Tlos–Sakl&#x131;kent–Pinara loop is the best full-day cultural drive from Ölüdeniz, combining the D400 highway, mountain roads, and three major Lycian sites in one route.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            <strong>Route, distance, and timing:</strong> The loop is roughly 120&ndash;140 km round trip from &Ouml;l&uuml;deniz and usually takes 3&ndash;3.5 hours of driving time, with a realistic full-day schedule from about 09:30 to 18:30. The route works well in a compact rental such as a Fiat Linea, Renault Taliant, Opel Astra, or Skoda Scala.
+            <strong>Route, distance, and timing:</strong> The loop is roughly 120–140 km round trip from Ölüdeniz and usually takes 3–3.5 hours of driving time, with a realistic full-day schedule from about 09:30 to 18:30. The route works well in a compact rental such as a Fiat Linea, Renault Taliant, Opel Astra, or Skoda Scala.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            <strong>Stage 1: &Ouml;l&uuml;deniz to Tlos:</strong> Drive via Fethiye and join the D400 highway, then follow signs for Tlos after about 22 km; the final 10 km to the site are on a narrow but paved road, and parking is free by the entrance area. Tlos is one of the most important Lycian settlements, and the site works well as a first stop because the approach is straightforward for standard cars.
+            <strong>Stage 1: Ölüdeniz to Tlos:</strong> Drive via Fethiye and join the D400 highway, then follow signs for Tlos after about 22 km; the final 10 km to the site are on a narrow but paved road, and parking is free by the entrance area. Tlos is one of the most important Lycian settlements, and the site works well as a first stop because the approach is straightforward for standard cars.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            <strong>Stage 2: Tlos to Sakl&#x131;kent Gorge:</strong> The next 8 km take you to Sakl&#x131;kent Gorge, where the road passes pine forest and riverside restaurants; in peak season, arriving before 10:30 helps avoid queues. Entry is typically 100&ndash;120 TL per person, and the area is a common stop on guided Jeep Safari tours as well as independent self-drives. See our <Link to="/parking-fuel-guide/" className="text-primary underline hover:text-accent">attraction parking guide</Link> for lot details and payment tips.
+            <strong>Stage 2: Tlos to Sakl&#x131;kent Gorge:</strong> The next 8 km take you to Sakl&#x131;kent Gorge, where the road passes pine forest and riverside restaurants; in peak season, arriving before 10:30 helps avoid queues. Entry is typically 100–120 TL per person, and the area is a common stop on guided Jeep Safari tours as well as independent self-drives. See our <Link to="/parking-fuel-guide/" className="text-primary underline hover:text-accent">attraction parking guide</Link> for lot details and payment tips.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
             <strong>Stage 3: Sakl&#x131;kent to Pinara:</strong> The final leg heads back toward the main highway, with Pinara reached by a short turnoff near Minare village; recent roadworks have improved the approach from gravel to paved surface. Pinara is a strong fit for travelers who want a quieter site than Xanthos or Patara Beach, and a simple sedan like a Renault Clio or Citroen C3 is enough for the access road.
@@ -171,7 +171,7 @@ const ScenicDrives = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-primary/85 to-primary/50" />
         <div className="container relative z-10 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-4">The Lycian Coast Awaits</h2>
-          <p className="text-lg text-white/90 max-w-2xl mx-auto">From Butterfly Valley to Kabak Beach &mdash; &Ouml;l&uuml;deniz&rsquo;s most dramatic coastal drives</p>
+          <p className="text-lg text-white/90 max-w-2xl mx-auto">From Butterfly Valley to Kabak Beach — Ölüdeniz’s most dramatic coastal drives</p>
         </div>
       </section>
 
@@ -180,19 +180,19 @@ const ScenicDrives = () => {
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center gap-3 mb-4">
             <MapPin className="h-7 w-7 text-primary" />
-            <h2 className="text-3xl font-bold">Kayak&ouml;y to Gemiler Island</h2>
+            <h2 className="text-3xl font-bold">Kayaköy to Gemiler Island</h2>
           </div>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            The Kayak&ouml;y to Gemiler Island drive is the easiest half-day trip from &Ouml;l&uuml;deniz, combining the ghost village of Kayak&ouml;y with the sea access at Gemiler Bay and Gemiler Island.
+            The Kayaköy to Gemiler Island drive is the easiest half-day trip from Ölüdeniz, combining the ghost village of Kayaköy with the sea access at Gemiler Bay and Gemiler Island.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            <strong>Route and drive time:</strong> From Hisar&ouml;n&uuml; above &Ouml;l&uuml;deniz, the road to Kayak&ouml;y takes about 10 minutes, and roadside parking is usually free; the village entry fee is around 100 TL and opening hours are typically 08:30&ndash;18:30. From Kayak&ouml;y, follow signs for Gemiler Adas&#x131; through K&#x131;nal&#x131; village to the beach road, which is paved all the way but very narrow on the final descent.
+            <strong>Route and drive time:</strong> From Hisarönü above Ölüdeniz, the road to Kayaköy takes about 10 minutes, and roadside parking is usually free; the village entry fee is around 100 TL and opening hours are typically 08:30–18:30. From Kayaköy, follow signs for Gemiler Adas&#x131; through K&#x131;nal&#x131; village to the beach road, which is paved all the way but very narrow on the final descent.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
             <strong>Best vehicle choice:</strong> A compact model such as a Renault Clio, Hyundai i20, or Kia Picanto is easier than a larger SUV on the tight bends and passing points. This is especially useful on the return climb when traffic meets descending vehicles near the olive groves.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            <strong>Parking and boat access:</strong> Beach attendants at Gemiler Bay usually charge about 10 TL in summer and often no fee in the off-season, while boats run from the beach to Gemiler Island, also known as St. Nicholas Island. The island entrance fee was approximately 70&ndash;100 TL as of the 2025&ndash;2026 season, so budget accordingly for the day.
+            <strong>Parking and boat access:</strong> Beach attendants at Gemiler Bay usually charge about 10 TL in summer and often no fee in the off-season, while boats run from the beach to Gemiler Island, also known as St. Nicholas Island. The island entrance fee was approximately 70–100 TL as of the 2025–2026 season, so budget accordingly for the day.
           </p>
         </div>
       </Section>
@@ -205,16 +205,16 @@ const ScenicDrives = () => {
             <h2 className="text-3xl font-bold">The D400 Coastal Route to Ka&#x15F;, Kalkan, Xanthos, and Patara</h2>
           </div>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            The D400 highway is the core coastal route of the Turkish Aegean and Turquoise Coast, and the &Ouml;l&uuml;deniz to Ka&#x15F; drive is one of the strongest one-day scenic runs in Mu&#x11F;la Province.
+            The D400 highway is the core coastal route of the Turkish Aegean and Turquoise Coast, and the Ölüdeniz to Ka&#x15F; drive is one of the strongest one-day scenic runs in Mu&#x11F;la Province.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            <strong>Main route and drive time:</strong> The standard route is &Ouml;l&uuml;deniz &rarr; Fethiye &rarr; D400 &rarr; Kalkan &rarr; Ka&#x15F;, covering about 110 km in roughly 2 hours without stops. This corridor is suitable for nearly all standard rentals, including Fiat Egea Cross, Dacia Duster, Ford Focus, Volkswagen Passat, and Nissan Qashqai. If you are picking up at the airport, our <Link to="/dalaman-airport-car-rental/" className="text-primary underline hover:text-accent">Dalaman Airport pickup guide</Link> covers the handover process. If Kalkan is your base for the Turquoise Coast rather than a day stop, the local guide to <a href="https://kalkan-car-rental.com/" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-accent">renting a car in Kalkan</a> covers in-town pickup points and parking.
+            <strong>Main route and drive time:</strong> The standard route is Ölüdeniz → Fethiye → D400 → Kalkan → Ka&#x15F;, covering about 110 km in roughly 2 hours without stops. This corridor is suitable for nearly all standard rentals, including Fiat Egea Cross, Dacia Duster, Ford Focus, Volkswagen Passat, and Nissan Qashqai. If you are picking up at the airport, our <Link to="/dalaman-airport-car-rental/" className="text-primary underline hover:text-accent">Dalaman Airport pickup guide</Link> covers the handover process. If Kalkan is your base for the Turquoise Coast rather than a day stop, the local guide to <a href="https://kalkan-car-rental.com/" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-accent">renting a car in Kalkan</a> covers in-town pickup points and parking.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
             <strong>Xanthos:</strong> Around the 65 km mark, Xanthos offers a UNESCO-listed ancient capital with easy roadside parking and minimal walking from the vehicle. For travelers interested in Lycian history, Xanthos is one of the clearest cultural stops on the route.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            <strong>Patara Beach and ancient city:</strong> The Patara turnoff comes around the 70 km point, and the beach stretches for about 18 km with a seasonal closing time of 20:00 for <em>Caretta caretta</em> nesting protection. Expect dual pricing for the combined site, with foreign visitor entry around &euro;15, and note that parking is on a boardwalk about 100&ndash;200 m from the sea.
+            <strong>Patara Beach and ancient city:</strong> The Patara turnoff comes around the 70 km point, and the beach stretches for about 18 km with a seasonal closing time of 20:00 for <em>Caretta caretta</em> nesting protection. Expect dual pricing for the combined site, with foreign visitor entry around €15, and note that parking is on a boardwalk about 100–200 m from the sea.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
             <strong>Letoon:</strong> Letoon sits just off the D400 and works well as a short detour if you want a quieter archaeological stop before continuing to Kalkan or Ka&#x15F;. The site is also a useful trail access point for walkers heading toward the Lycian Way.
@@ -233,7 +233,7 @@ const ScenicDrives = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-primary/85 to-primary/50" />
         <div className="container relative z-10 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-4">Lycian Heritage by Car</h2>
-          <p className="text-lg text-white/90 max-w-2xl mx-auto">Tlos, Sakl&#x131;kent, Pinara, Xanthos, and Patara &mdash; all reachable in a standard rental</p>
+          <p className="text-lg text-white/90 max-w-2xl mx-auto">Tlos, Sakl&#x131;kent, Pinara, Xanthos, and Patara — all reachable in a standard rental</p>
         </div>
       </section>
 
@@ -245,16 +245,16 @@ const ScenicDrives = () => {
             <h2 className="text-3xl font-bold">Mountain Village Escapes</h2>
           </div>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            Mountain villages near &Ouml;l&uuml;deniz offer cooler air, shorter drives, and a different side of Fethiye and Mu&#x11F;la Province away from the coast.
+            Mountain villages near Ölüdeniz offer cooler air, shorter drives, and a different side of Fethiye and Mu&#x11F;la Province away from the coast.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            <strong>&Uuml;z&uuml;ml&uuml; (Ye&#x15F;il&uuml;z&uuml;ml&uuml;):</strong> &Uuml;z&uuml;ml&uuml; sits on a plateau over 600 m above sea level and is usually reached in 25&ndash;30 minutes from Fethiye, about 15&ndash;17 km away. The access road is wide and well maintained, making it easy in a small car like a Fiat Egea, Hyundai i20, or Renault Symbol, and the village is a practical lunch stop when coastal temperatures reach 40&deg;C.
+            <strong>Üzümlü (Ye&#x15F;ilüzümlü):</strong> Üzümlü sits on a plateau over 600 m above sea level and is usually reached in 25–30 minutes from Fethiye, about 15–17 km away. The access road is wide and well maintained, making it easy in a small car like a Fiat Egea, Hyundai i20, or Renault Symbol, and the village is a practical lunch stop when coastal temperatures reach 40°C.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            <strong>Fethiye to Dalyan:</strong> Dalyan is about 61 km from Fethiye and usually takes 50&ndash;75 minutes via the D400 through Ortaca, with a scenic extension through K&ouml;yce&#x11F;iz adding 20&ndash;30 minutes. Along the way, G&ouml;cek is a worthwhile marina stop, while Dalyan itself offers the rock tombs, &#x130;ztuzu Beach, and the Sultaniye hot springs.
+            <strong>Fethiye to Dalyan:</strong> Dalyan is about 61 km from Fethiye and usually takes 50–75 minutes via the D400 through Ortaca, with a scenic extension through Köyce&#x11F;iz adding 20–30 minutes. Along the way, Göcek is a worthwhile marina stop, while Dalyan itself offers the rock tombs, &#x130;ztuzu Beach, and the Sultaniye hot springs.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            <strong>Nearby destinations:</strong> For longer coastal loops, travelers often combine Dalyan with K&ouml;yce&#x11F;iz or a return route past Fethiye, while others use the same area as a staging point for Ka&#x15F;, Kalkan, or Pamukkale on multi-day trips. These are all paved road options, so they remain suitable for standard hire cars.
+            <strong>Nearby destinations:</strong> For longer coastal loops, travelers often combine Dalyan with Köyce&#x11F;iz or a return route past Fethiye, while others use the same area as a staging point for Ka&#x15F;, Kalkan, or Pamukkale on multi-day trips. These are all paved road options, so they remain suitable for standard hire cars.
           </p>
         </div>
       </Section>
@@ -264,10 +264,10 @@ const ScenicDrives = () => {
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center gap-3 mb-4">
             <Car className="h-7 w-7 text-primary" />
-            <h2 className="text-3xl font-bold">4WD vs Standard Car &mdash; What You Actually Need</h2>
+            <h2 className="text-3xl font-bold">4WD vs Standard Car — What You Actually Need</h2>
           </div>
           <p className="text-gray-700 mb-6 leading-relaxed">
-            For most scenic drives around &Ouml;l&uuml;deniz, a standard car is enough, and a 4WD is only necessary for specific unpaved sections.
+            For most scenic drives around Ölüdeniz, a standard car is enough, and a 4WD is only necessary for specific unpaved sections.
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -287,13 +287,13 @@ const ScenicDrives = () => {
                   <td className="p-3 border-b">CDW/SCDW usually valid on paved roads</td>
                 </tr>
                 <tr className="bg-[#F7F5F0]">
-                  <td className="p-3 border-b">Tlos&ndash;Sakl&#x131;kent&ndash;Pinara loop</td>
+                  <td className="p-3 border-b">Tlos–Sakl&#x131;kent–Pinara loop</td>
                   <td className="p-3 border-b">Standard car OK</td>
                   <td className="p-3 border-b">Fully paved main and secondary roads</td>
                   <td className="p-3 border-b">Normal road-use coverage applies</td>
                 </tr>
                 <tr className="bg-white">
-                  <td className="p-3 border-b">Kayak&ouml;y to Gemiler Bay</td>
+                  <td className="p-3 border-b">Kayaköy to Gemiler Bay</td>
                   <td className="p-3 border-b">Standard car OK</td>
                   <td className="p-3 border-b">Paved, very narrow final descent</td>
                   <td className="p-3 border-b">Check excess/deductible terms</td>
@@ -305,7 +305,7 @@ const ScenicDrives = () => {
                   <td className="p-3 border-b">Standard third-party liability and ZMSS apply</td>
                 </tr>
                 <tr className="bg-white">
-                  <td className="p-3 border-b">&Uuml;z&uuml;ml&uuml; and Dalyan day trips</td>
+                  <td className="p-3 border-b">Üzümlü and Dalyan day trips</td>
                   <td className="p-3 border-b">Standard car OK</td>
                   <td className="p-3 border-b">Wide, well-maintained roads</td>
                   <td className="p-3 border-b">Normal contract terms apply</td>
@@ -329,7 +329,7 @@ const ScenicDrives = () => {
             <strong>Insurance terminology used by Turkish rental desks:</strong> CDW is Collision Damage Waiver, SCDW is Super Collision Damage Waiver, FDW means Full Damage Waiver, and zero excess or full coverage usually means the deductible is reduced to zero. In Turkey, rental paperwork may also use <em>franchise</em>, <em>Kasko</em>, <em>muafiyet</em>, <em>Zorunlu Trafik Sigortas&#x131;</em>, ZMSS, and third-party liability, so review the contract before leaving the airport rental counter.
           </p>
           <p className="text-gray-700 mt-4 leading-relaxed">
-            Turkish rental contracts often require preauthorisation on a credit card, and the amount can vary by company such as Oscar Rent a Car, Yelken Rent a Car, Marin Rent a Car, Turun&ccedil; Rent a Car, TinyAkropol, Circular Car Hire, Apple Rent a Car, Babadan Rent a Car, or Localrent partners. Ask for the deposit amount, the excess amount, and the road-use exclusions in writing at Dalaman Airport (DLM) before driving away.
+            Turkish rental contracts often require preauthorisation on a credit card, and the amount can vary by company such as Oscar Rent a Car, Yelken Rent a Car, Marin Rent a Car, Turunç Rent a Car, TinyAkropol, Circular Car Hire, Apple Rent a Car, Babadan Rent a Car, or Localrent partners. Ask for the deposit amount, the excess amount, and the road-use exclusions in writing at Dalaman Airport (DLM) before driving away.
           </p>
         </div>
       </Section>
@@ -339,10 +339,10 @@ const ScenicDrives = () => {
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center gap-3 mb-4">
             <Shield className="h-7 w-7 text-primary" />
-            <h2 className="text-3xl font-bold">Best Rental Car Picks for &Ouml;l&uuml;deniz Day Trips</h2>
+            <h2 className="text-3xl font-bold">Best Rental Car Picks for Ölüdeniz Day Trips</h2>
           </div>
           <p className="text-gray-700 mb-6 leading-relaxed">
-            The best rental car for &Ouml;l&uuml;deniz depends on the road type, passenger count, and luggage load, but a small or compact car is enough for most routes.
+            The best rental car for Ölüdeniz depends on the road type, passenger count, and luggage load, but a small or compact car is enough for most routes.
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -362,7 +362,7 @@ const ScenicDrives = () => {
                 <tr className="bg-[#F7F5F0]">
                   <td className="p-3 border-b">Mixed highway and village routes</td>
                   <td className="p-3 border-b">Fiat Egea Cross, Renault Taliant, Opel Astra, Skoda Scala</td>
-                  <td className="p-3 border-b">Stable on the D400 and comfortable for 2&ndash;4 people</td>
+                  <td className="p-3 border-b">Stable on the D400 and comfortable for 2–4 people</td>
                 </tr>
                 <tr className="bg-white">
                   <td className="p-3 border-b">Family and luggage-heavy travel</td>
@@ -378,7 +378,7 @@ const ScenicDrives = () => {
             </table>
           </div>
           <p className="text-gray-700 mt-4 leading-relaxed">
-            <strong>Practical pick by route:</strong> For the Kabak village road, a Fiat Egea Cross or Dacia Duster is a comfortable choice, while Kayak&ouml;y, Sakl&#x131;kent, and the D400 to Ka&#x15F; are equally manageable in a Renault Clio or Hyundai Bayon. If you plan to stay within the paved network around &Ouml;l&uuml;deniz, a small hatchback usually offers the best value.
+            <strong>Practical pick by route:</strong> For the Kabak village road, a Fiat Egea Cross or Dacia Duster is a comfortable choice, while Kayaköy, Sakl&#x131;kent, and the D400 to Ka&#x15F; are equally manageable in a Renault Clio or Hyundai Bayon. If you plan to stay within the paved network around Ölüdeniz, a small hatchback usually offers the best value.
           </p>
         </div>
       </Section>
@@ -407,7 +407,7 @@ const ScenicDrives = () => {
         <div className="relative z-10 max-w-3xl mx-auto px-4 text-center text-white">
           <p className="text-xl mb-6">Ready to explore the Lycian Coast? Compare rental deals from local agencies.</p>
           <Link to="/#compare" className="inline-block bg-white text-primary font-semibold px-8 py-3 rounded-md hover:bg-gray-100 transition-colors">
-            Compare &Ouml;l&uuml;deniz Car Rental Deals
+            Compare Ölüdeniz Car Rental Deals
           </Link>
         </div>
       </section>

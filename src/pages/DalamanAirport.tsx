@@ -80,9 +80,9 @@ const DalamanAirport = () => {
         <img src={heroDalamanAirport} alt="Dalaman Airport terminal exterior with rental car parking area" className="absolute inset-0 w-full h-full object-cover" loading="eager" fetchpriority="high" />
         <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/75 to-primary/50" />
         <div className="relative z-10 max-w-4xl mx-auto px-4 py-16 text-center text-white">
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">Dalaman Airport Car Rental &mdash; Your Complete Pickup Guide</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6">Dalaman Airport Car Rental — Your Complete Pickup Guide</h1>
           <p className="text-lg md:text-xl leading-relaxed text-white/90">
-            Collecting a rental car at Dalaman Airport (DLM) is usually the fastest way to reach &Ouml;l&uuml;deniz, and the standard route covers about 60 kilometres in 75&ndash;90 minutes via the D400 highway. Dalaman Airport sits in Mu&#x11F;la Province on the Turkish Aegean, and the drive follows the Lycian Coast/Turquoise Coast corridor past G&ouml;cek, Ovac&#x131;k, and Hisar&ouml;n&uuml; before the descent to &Ouml;l&uuml;deniz and the Blue Lagoon. If your booking uses a terminal counter, meet-and-greet, or name sign pickup, you can still complete the handover in the arrivals hall with your passport, driving license, and credit card ready. For a smoother start, compare policies from <strong>Dalaman Car Hire</strong>, <strong>Oscar Rent a Car</strong>, <strong>Yelken Rent a Car</strong>, <strong>Marin Rent a Car</strong>, <strong>Turun&ccedil; Rent a Car</strong>, <strong>TinyAkropol</strong>, <strong>Circular Car Hire</strong>, <strong>Apple Rent a Car</strong>, <strong>Garenta</strong>, <strong>Sixt</strong>, <strong>Enterprise</strong>, <strong>Avis</strong>, <strong>Europcar</strong>, <strong>Cizgi Rent a Car</strong>, <strong>Babadan Rent a Car</strong>, <strong>Budget</strong>, and <strong>Localrent</strong> before you land.
+            Collecting a rental car at Dalaman Airport (DLM) is usually the fastest way to reach Ölüdeniz, and the standard route covers about 60 kilometres in 75–90 minutes via the D400 highway. Dalaman Airport sits in Mu&#x11F;la Province on the Turkish Aegean, and the drive follows the Lycian Coast/Turquoise Coast corridor past Göcek, Ovac&#x131;k, and Hisarönü before the descent to Ölüdeniz and the Blue Lagoon. If your booking uses a terminal counter, meet-and-greet, or name sign pickup, you can still complete the handover in the arrivals hall with your passport, driving license, and credit card ready. For a smoother start, compare policies from <strong>Dalaman Car Hire</strong>, <strong>Oscar Rent a Car</strong>, <strong>Yelken Rent a Car</strong>, <strong>Marin Rent a Car</strong>, <strong>Turunç Rent a Car</strong>, <strong>TinyAkropol</strong>, <strong>Circular Car Hire</strong>, <strong>Apple Rent a Car</strong>, <strong>Garenta</strong>, <strong>Sixt</strong>, <strong>Enterprise</strong>, <strong>Avis</strong>, <strong>Europcar</strong>, <strong>Cizgi Rent a Car</strong>, <strong>Babadan Rent a Car</strong>, <strong>Budget</strong>, and <strong>Localrent</strong> before you land.
           </p>
         </div>
       </section>
@@ -101,7 +101,7 @@ const DalamanAirport = () => {
             <h2 className="text-3xl font-bold">Picking Up Your Rental Car at Dalaman Airport</h2>
           </div>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            Dalaman Airport rental pickup is straightforward because most suppliers place their desks in the terminal or use a meet-and-greet service in the arrivals hall. International brands such as <strong>Enterprise</strong>, <strong>Avis</strong>, <strong>Europcar</strong>, <strong>Sixt</strong>, <strong>Garenta</strong>, and <strong>Budget</strong> usually operate a rental counter inside the terminal, while local providers like <strong>Cizgi Rent a Car</strong>, <strong>Babadan Rent a Car</strong>, <strong>Oscar Rent a Car</strong>, <strong>Yelken Rent a Car</strong>, <strong>Marin Rent a Car</strong>, <strong>Turun&ccedil; Rent a Car</strong>, <strong>TinyAkropol</strong>, <strong>Circular Car Hire</strong>, <strong>Apple Rent a Car</strong>, and <strong>Dalaman Car Hire</strong> often meet customers with a name sign at the airport exit.
+            Dalaman Airport rental pickup is straightforward because most suppliers place their desks in the terminal or use a meet-and-greet service in the arrivals hall. International brands such as <strong>Enterprise</strong>, <strong>Avis</strong>, <strong>Europcar</strong>, <strong>Sixt</strong>, <strong>Garenta</strong>, and <strong>Budget</strong> usually operate a rental counter inside the terminal, while local providers like <strong>Cizgi Rent a Car</strong>, <strong>Babadan Rent a Car</strong>, <strong>Oscar Rent a Car</strong>, <strong>Yelken Rent a Car</strong>, <strong>Marin Rent a Car</strong>, <strong>Turunç Rent a Car</strong>, <strong>TinyAkropol</strong>, <strong>Circular Car Hire</strong>, <strong>Apple Rent a Car</strong>, and <strong>Dalaman Car Hire</strong> often meet customers with a name sign at the airport exit.
           </p>
           <p className="text-gray-700 mb-4 leading-relaxed">
             The primary driver must present a valid <strong>driving license</strong>, <strong>passport or national ID</strong>, <strong>credit card</strong>, and <strong>booking confirmation</strong> at pickup. Additional drivers must also show their own licenses, and many suppliers require every named driver to be physically present at the counter.
@@ -111,7 +111,7 @@ const DalamanAirport = () => {
           </p>
           <InfoBox>
             <p className="text-gray-700">
-              Most international companies require a <strong>preauthorisation</strong> on an embossed credit card in the main driver&rsquo;s name, and they often reject debit cards, prepaid cards, and mobile wallets for the deposit. <strong>Localrent</strong> and some local agencies may accept debit cards or cash for selected bookings, but the exact rule depends on the supplier and the vehicle class.
+              Most international companies require a <strong>preauthorisation</strong> on an embossed credit card in the main driver’s name, and they often reject debit cards, prepaid cards, and mobile wallets for the deposit. <strong>Localrent</strong> and some local agencies may accept debit cards or cash for selected bookings, but the exact rule depends on the supplier and the vehicle class.
             </p>
           </InfoBox>
         </div>
@@ -125,7 +125,7 @@ const DalamanAirport = () => {
             <h2 className="text-3xl font-bold">Insurance, Deposits, and Excess Rules in Turkey</h2>
           </div>
           <p className="text-gray-700 mb-6 leading-relaxed">
-            Car hire in Turkey normally includes mandatory third-party liability cover, known locally as <strong>Zorunlu Trafik Sigortas&#x131;</strong> or <strong>ZMSS</strong>, plus optional collision protection that may be sold as <strong>CDW</strong>, <strong>SCDW</strong>, <strong>FDW</strong>, <strong>Kasko</strong>, <strong>zero excess</strong>, or <strong>full coverage</strong>. The legal compulsory policy covers injury or damage to other parties, while the rental contract usually keeps an excess, deductible, or franchise on the renter&rsquo;s side unless you buy a waiver. For example, a <strong>Fiat Egea</strong> can be listed at <strong>&euro;18&ndash;&euro;28 per day</strong> with CDW and a <strong>&euro;120&ndash;&euro;250 excess</strong>, while a <strong>Dacia Duster</strong> or <strong>Hyundai Bayon</strong> often costs more because the deposit and franchise are higher.
+            Car hire in Turkey normally includes mandatory third-party liability cover, known locally as <strong>Zorunlu Trafik Sigortas&#x131;</strong> or <strong>ZMSS</strong>, plus optional collision protection that may be sold as <strong>CDW</strong>, <strong>SCDW</strong>, <strong>FDW</strong>, <strong>Kasko</strong>, <strong>zero excess</strong>, or <strong>full coverage</strong>. The legal compulsory policy covers injury or damage to other parties, while the rental contract usually keeps an excess, deductible, or franchise on the renter’s side unless you buy a waiver. For example, a <strong>Fiat Egea</strong> can be listed at <strong>€18–€28 per day</strong> with CDW and a <strong>€120–€250 excess</strong>, while a <strong>Dacia Duster</strong> or <strong>Hyundai Bayon</strong> often costs more because the deposit and franchise are higher.
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -171,7 +171,7 @@ const DalamanAirport = () => {
             </table>
           </div>
           <p className="text-gray-700 mt-4 leading-relaxed">
-            A preauthorisation block is standard at Dalaman Airport, and the amount usually ranges from about <strong>&euro;120</strong> for a <strong>Kia Picanto</strong> or <strong>Renault Clio</strong> to <strong>&euro;250 or more</strong> for a <strong>Volkswagen Passat</strong>, <strong>Ford Focus</strong>, or <strong>Nissan Qashqai</strong>. Banks may take <strong>7&ndash;14 business days</strong> to release the funds after return, so a zero excess or full coverage upgrade can be useful if you want to reduce the blocked amount, but some packages still exclude tyres, glass, underbody damage, or lost keys. For a full breakdown of every coverage type, see our <Link to="/rental-tips-insurance/" className="text-primary underline hover:text-accent">insurance and rental tips guide</Link>.
+            A preauthorisation block is standard at Dalaman Airport, and the amount usually ranges from about <strong>€120</strong> for a <strong>Kia Picanto</strong> or <strong>Renault Clio</strong> to <strong>€250 or more</strong> for a <strong>Volkswagen Passat</strong>, <strong>Ford Focus</strong>, or <strong>Nissan Qashqai</strong>. Banks may take <strong>7–14 business days</strong> to release the funds after return, so a zero excess or full coverage upgrade can be useful if you want to reduce the blocked amount, but some packages still exclude tyres, glass, underbody damage, or lost keys. For a full breakdown of every coverage type, see our <Link to="/rental-tips-insurance/" className="text-primary underline hover:text-accent">insurance and rental tips guide</Link>.
           </p>
         </div>
       </Section>
@@ -181,13 +181,13 @@ const DalamanAirport = () => {
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center gap-3 mb-4">
             <Route className="h-7 w-7 text-primary" />
-            <h2 className="text-3xl font-bold">Driving from Dalaman Airport to &Ouml;l&uuml;deniz</h2>
+            <h2 className="text-3xl font-bold">Driving from Dalaman Airport to Ölüdeniz</h2>
           </div>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            The drive from Dalaman Airport to &Ouml;l&uuml;deniz is about <strong>60 kilometres</strong> and normally takes <strong>75&ndash;90 minutes</strong> under daylight traffic. The route leaves the airport, joins the <strong>D400 highway</strong>, passes through <strong>G&ouml;cek</strong>, continues toward <strong>Fethiye</strong>, and then climbs through <strong>Ovac&#x131;k</strong> and <strong>Hisar&ouml;n&uuml;</strong> before descending toward <strong>&Ouml;l&uuml;deniz</strong> and the <strong>Blue Lagoon</strong>. If you are staying in nearby bases such as <strong>&Ccedil;al&#x131;&#x15F; Beach</strong>, <strong>Kayak&ouml;y</strong>, <strong>Faralya</strong>, <strong>Kabak Beach</strong>, or <strong>&Uuml;z&uuml;ml&uuml;</strong>, the same road network is used for most access.
+            The drive from Dalaman Airport to Ölüdeniz is about <strong>60 kilometres</strong> and normally takes <strong>75–90 minutes</strong> under daylight traffic. The route leaves the airport, joins the <strong>D400 highway</strong>, passes through <strong>Göcek</strong>, continues toward <strong>Fethiye</strong>, and then climbs through <strong>Ovac&#x131;k</strong> and <strong>Hisarönü</strong> before descending toward <strong>Ölüdeniz</strong> and the <strong>Blue Lagoon</strong>. If you are staying in nearby bases such as <strong>Çal&#x131;&#x15F; Beach</strong>, <strong>Kayaköy</strong>, <strong>Faralya</strong>, <strong>Kabak Beach</strong>, or <strong>Üzümlü</strong>, the same road network is used for most access.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            A standard compact such as a <strong>Fiat Egea</strong>, <strong>Renault Clio</strong>, <strong>Hyundai i20</strong>, <strong>Citroen C3</strong>, <strong>Opel Astra</strong>, <strong>Skoda Scala</strong>, or <strong>Renault Taliant</strong> is enough for the main route, but a <strong>Dacia Duster</strong> or <strong>Fiat Egea Cross</strong> is more comfortable if you plan to visit <strong>Babada&#x11F; Mountain</strong>, <strong>Kelebekler Vadisi/Butterfly Valley</strong>, <strong>Gemiler Island</strong>, or the higher roads around <strong>Faralya</strong>. Drivers heading farther afield to <strong>Sakl&#x131;kent Gorge</strong>, <strong>Tlos</strong>, <strong>Xanthos</strong>, <strong>Letoon</strong>, <strong>Patara Beach</strong>, <strong>Ka&#x15F;</strong>, <strong>Kalkan</strong>, <strong>Dalyan</strong>, <strong>K&ouml;yce&#x11F;iz</strong>, <strong>G&ouml;cek</strong>, or <strong>Pamukkale</strong> often choose a crossover or full-size saloon such as a <strong>Ford Focus</strong> or <strong>Volkswagen Passat</strong>.
+            A standard compact such as a <strong>Fiat Egea</strong>, <strong>Renault Clio</strong>, <strong>Hyundai i20</strong>, <strong>Citroen C3</strong>, <strong>Opel Astra</strong>, <strong>Skoda Scala</strong>, or <strong>Renault Taliant</strong> is enough for the main route, but a <strong>Dacia Duster</strong> or <strong>Fiat Egea Cross</strong> is more comfortable if you plan to visit <strong>Babada&#x11F; Mountain</strong>, <strong>Kelebekler Vadisi/Butterfly Valley</strong>, <strong>Gemiler Island</strong>, or the higher roads around <strong>Faralya</strong>. Drivers heading farther afield to <strong>Sakl&#x131;kent Gorge</strong>, <strong>Tlos</strong>, <strong>Xanthos</strong>, <strong>Letoon</strong>, <strong>Patara Beach</strong>, <strong>Ka&#x15F;</strong>, <strong>Kalkan</strong>, <strong>Dalyan</strong>, <strong>Köyce&#x11F;iz</strong>, <strong>Göcek</strong>, or <strong>Pamukkale</strong> often choose a crossover or full-size saloon such as a <strong>Ford Focus</strong> or <strong>Volkswagen Passat</strong>.
           </p>
         </div>
       </Section>
@@ -197,13 +197,13 @@ const DalamanAirport = () => {
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center gap-3 mb-4">
             <Mountain className="h-7 w-7 text-primary" />
-            <h2 className="text-3xl font-bold">The G&ouml;cek Tunnel and the Mountain Bypass</h2>
+            <h2 className="text-3xl font-bold">The Göcek Tunnel and the Mountain Bypass</h2>
           </div>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            The G&ouml;cek Tunnel is a <strong>900-metre private toll tunnel</strong> on the D400 corridor, and it is the fastest way through the hillside section. The standard car toll is <strong>75 TL</strong> for the 2026 season, up from 60 TL in 2025, and the charge applies in both directions. The tunnel accepts <strong>cash</strong>, <strong>credit cards</strong>, and <strong>HGS</strong>, while the older mountain bypass is free, roughly <strong>5.5 kilometres</strong> long, and known for <strong>44 bends</strong>.
+            The Göcek Tunnel is a <strong>900-metre private toll tunnel</strong> on the D400 corridor, and it is the fastest way through the hillside section. The standard car toll is <strong>75 TL</strong> for the 2026 season, up from 60 TL in 2025, and the charge applies in both directions. The tunnel accepts <strong>cash</strong>, <strong>credit cards</strong>, and <strong>HGS</strong>, while the older mountain bypass is free, roughly <strong>5.5 kilometres</strong> long, and known for <strong>44 bends</strong>.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            The bypass is useful if you want a scenic route with views over the G&ouml;cek bays, but it can add <strong>15&ndash;20 minutes</strong> in normal traffic. Rental companies do not always explain toll handling clearly, so ask whether HGS charges are billed later with an admin fee or preloaded into your invoice.
+            The bypass is useful if you want a scenic route with views over the Göcek bays, but it can add <strong>15–20 minutes</strong> in normal traffic. Rental companies do not always explain toll handling clearly, so ask whether HGS charges are billed later with an admin fee or preloaded into your invoice.
           </p>
         </div>
       </Section>
@@ -213,8 +213,8 @@ const DalamanAirport = () => {
         <img src={sectionGocekTunnel} alt="Göcek Tunnel entrance on the D400 highway near Dalaman" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
         <div className="absolute inset-0 bg-gradient-to-r from-primary/85 to-primary/50" />
         <div className="container relative z-10 text-center text-white">
-          <h2 className="text-2xl md:text-3xl font-bold mb-4">The G&ouml;cek Tunnel &mdash; 75 TL Toll or 44-Bend Mountain Bypass</h2>
-          <p className="text-lg text-white/90 max-w-2xl mx-auto">Choose the fast tunnel or the scenic mountain road with views over G&ouml;cek bays</p>
+          <h2 className="text-2xl md:text-3xl font-bold mb-4">The Göcek Tunnel — 75 TL Toll or 44-Bend Mountain Bypass</h2>
+          <p className="text-lg text-white/90 max-w-2xl mx-auto">Choose the fast tunnel or the scenic mountain road with views over Göcek bays</p>
         </div>
       </section>
 
@@ -226,7 +226,7 @@ const DalamanAirport = () => {
             <h2 className="text-3xl font-bold">HGS Electronic Tolls and Rental Billing</h2>
           </div>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            Turkey uses <strong>HGS</strong>, or <strong>H&#x131;zl&#x131; Ge&ccedil;i&#x15F; Sistemi</strong>, for electronic toll collection on highways and bridges, and OGS was retired in March 2022. Most Dalaman Airport vehicles have an HGS sticker on the windshield, so tolls are usually recorded automatically as you pass through the lane. That convenience matters on routes toward <strong>Fethiye</strong>, <strong>Ka&#x15F;</strong>, and <strong>Pamukkale</strong>, where toll roads may appear on longer trips.
+            Turkey uses <strong>HGS</strong>, or <strong>H&#x131;zl&#x131; Geçi&#x15F; Sistemi</strong>, for electronic toll collection on highways and bridges, and OGS was retired in March 2022. Most Dalaman Airport vehicles have an HGS sticker on the windshield, so tolls are usually recorded automatically as you pass through the lane. That convenience matters on routes toward <strong>Fethiye</strong>, <strong>Ka&#x15F;</strong>, and <strong>Pamukkale</strong>, where toll roads may appear on longer trips.
           </p>
           <WarningBox>
             <p className="text-gray-700">
@@ -257,14 +257,14 @@ const DalamanAirport = () => {
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center gap-3 mb-4">
             <Construction className="h-7 w-7 text-primary" />
-            <h2 className="text-3xl font-bold">Road Construction Alert on the Fethiye&ndash;&Ouml;l&uuml;deniz Corridor</h2>
+            <h2 className="text-3xl font-bold">Road Construction Alert on the Fethiye–Ölüdeniz Corridor</h2>
           </div>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            Road works on the <strong>13.5-kilometre Fethiye&ndash;&Ouml;l&uuml;deniz corridor</strong> are important for 2026 travellers because the project is backed by a <strong>328-million-TL budget</strong> and staged traffic management. Stage 1 between <strong>Patlang&#x131;&ccedil;</strong> and <strong>Ovac&#x131;k</strong> has been completed with widening to 15 metres, Stage 2 between <strong>Ovac&#x131;k</strong> and the city center is in progress, Stage 3 between <strong>Hisar&ouml;n&uuml;</strong> and <strong>&Ouml;l&uuml;deniz</strong> has been completed, and Stage 4 between <strong>&Ouml;l&uuml;deniz</strong> and <strong>Kayak&ouml;y</strong> is mostly completed.
+            Road works on the <strong>13.5-kilometre Fethiye–Ölüdeniz corridor</strong> are important for 2026 travellers because the project is backed by a <strong>328-million-TL budget</strong> and staged traffic management. Stage 1 between <strong>Patlang&#x131;ç</strong> and <strong>Ovac&#x131;k</strong> has been completed with widening to 15 metres, Stage 2 between <strong>Ovac&#x131;k</strong> and the city center is in progress, Stage 3 between <strong>Hisarönü</strong> and <strong>Ölüdeniz</strong> has been completed, and Stage 4 between <strong>Ölüdeniz</strong> and <strong>Kayaköy</strong> is mostly completed.
           </p>
           <InfoBox>
             <p className="text-gray-700">
-              Construction is usually paused from June to August, which means <strong>April&ndash;May</strong> and <strong>September&ndash;October</strong> are the most likely months for delays, diversions, or single-lane sections. If you are staying in <strong>Fethiye</strong>, <strong>&Ouml;l&uuml;deniz</strong>, <strong>Kayak&ouml;y</strong>, or <strong>Ovac&#x131;k</strong> during those shoulder months, allow extra time and expect variable speeds near work zones.
+              Construction is usually paused from June to August, which means <strong>April–May</strong> and <strong>September–October</strong> are the most likely months for delays, diversions, or single-lane sections. If you are staying in <strong>Fethiye</strong>, <strong>Ölüdeniz</strong>, <strong>Kayaköy</strong>, or <strong>Ovac&#x131;k</strong> during those shoulder months, allow extra time and expect variable speeds near work zones.
             </p>
           </InfoBox>
         </div>

@@ -69,7 +69,7 @@ const TrafficFines = () => {
             Traffic Fines in a Rental Car Around Ölüdeniz: Who Actually Pays, and How Much
           </h1>
           <p className="text-lg md:text-xl leading-relaxed text-white/90">
-            Since 27 February 2026 a fine caught in a hire car is normally issued to <strong>you</strong>, the renter — not to the rental company. You almost certainly cannot pay it yourself, and the figure that reaches your card is the fine plus the firm&rsquo;s own handling fee.
+            Since 27 February 2026 a fine caught in a hire car is normally issued to <strong>you</strong>, the renter — not to the rental company. You almost certainly cannot pay it yourself, and the figure that reaches your card is the fine plus the firm’s own handling fee.
           </p>
         </div>
       </section>
@@ -90,7 +90,7 @@ const TrafficFines = () => {
             </p>
             <ul className="text-gray-800 leading-relaxed list-disc pl-5 space-y-1">
               <li><strong>Cizgi</strong> adds a flat <strong>300 TL</strong> per fine — the only structure here that leaves you below the headline figure on a large fine.</li>
-              <li><strong>Oscar</strong> adds <strong>25% of the base fine</strong>, which almost exactly cancels the state&rsquo;s 25% early-payment discount: you pay roughly the full base fine.</li>
+              <li><strong>Oscar</strong> adds <strong>25% of the base fine</strong>, which almost exactly cancels the state’s 25% early-payment discount: you pay roughly the full base fine.</li>
               <li><strong>Garenta</strong> adds <strong>30%</strong> (plus 12% on HGS tolls), so you pay <strong>more</strong> than the base fine — a 5,000 TL red light costs you 5,250 TL.</li>
               <li>The 25% discount runs <strong>one month from notification</strong>, and whether it reaches you depends on how fast your firm pays.</li>
             </ul>
@@ -112,7 +112,7 @@ const TrafficFines = () => {
             Who the Fine Is Actually Issued To Now
           </h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Before 27 February 2026, a speed camera that caught a hire car&rsquo;s plate produced a penalty notice addressed to the registered owner — the rental company — under Article 116 of the Highway Traffic Law (KTK, Law No. 2918). The company then had internal terms to pass the cost to whoever had the car booked. Law No. 7574, passed by parliament on 12 February 2026 and published in the Resmî Gazete on 27 February 2026, changes that starting point: where KABİS confirms the vehicle was under an active rental contract on the date of the offence, the notice is directed to the renter instead. The law took effect on publication.
+            Before 27 February 2026, a speed camera that caught a hire car’s plate produced a penalty notice addressed to the registered owner — the rental company — under Article 116 of the Highway Traffic Law (KTK, Law No. 2918). The company then had internal terms to pass the cost to whoever had the car booked. Law No. 7574, passed by parliament on 12 February 2026 and published in the Resmî Gazete on 27 February 2026, changes that starting point: where KABİS confirms the vehicle was under an active rental contract on the date of the offence, the notice is directed to the renter instead. The law took effect on publication.
           </p>
           <div className="grid md:grid-cols-2 gap-8 items-start mt-6">
             <div>
@@ -143,10 +143,10 @@ const TrafficFines = () => {
             How the Money Actually Reaches Your Card
           </h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Where a notice is served on the rental company rather than the renter, it goes through <strong>e-Tebligat</strong>, the electronic notification system, and is legally deemed served at the end of the fifth day after it lands in the company&rsquo;s electronic inbox. That five-day clock is what starts the countdown to the 25% early-payment discount described below.
+            Where a notice is served on the rental company rather than the renter, it goes through <strong>e-Tebligat</strong>, the electronic notification system, and is legally deemed served at the end of the fifth day after it lands in the company’s electronic inbox. That five-day clock is what starts the countdown to the 25% early-payment discount described below.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            Either way, the contractual route to your money is the same one you signed at the pick-up desk: a clause allowing the firm to charge fines, tolls and associated fees to the card on file, sometimes weeks or months after you have flown home from Dalaman. This is standard across Turkish rental agreements and is exactly why a charge can appear with no warning — the underlying offence, the notice, and the firm&rsquo;s own payment cycle can each take weeks. For the full rundown of what else can legitimately hit your card under a Turkish rental contract, see our{" "}
+            Either way, the contractual route to your money is the same one you signed at the pick-up desk: a clause allowing the firm to charge fines, tolls and associated fees to the card on file, sometimes weeks or months after you have flown home from Dalaman. This is standard across Turkish rental agreements and is exactly why a charge can appear with no warning — the underlying offence, the notice, and the firm’s own payment cycle can each take weeks. For the full rundown of what else can legitimately hit your card under a Turkish rental contract, see our{" "}
             <Link to="/rental-tips-insurance/" className="text-primary hover:underline">
               rental insurance and scam-avoidance guide
             </Link>.
@@ -159,7 +159,7 @@ const TrafficFines = () => {
         <div className="max-w-5xl mx-auto">
           <h2 className="text-3xl font-bold mb-6">What Actually Leaves Your Card: The Real Numbers</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            This table sets out the 2026 base fine, the discounted price if it is paid promptly, and what each named rental firm&rsquo;s published fee structure adds — calculated, as documented, on the <strong>base</strong> fine rather than the discounted amount actually paid.
+            This table sets out the 2026 base fine, the discounted price if it is paid promptly, and what each named rental firm’s published fee structure adds — calculated, as documented, on the <strong>base</strong> fine rather than the discounted amount actually paid.
           </p>
           <div className="overflow-x-auto rounded-lg border border-gray-200">
             <table className="w-full border-collapse text-sm">
@@ -175,7 +175,7 @@ const TrafficFines = () => {
               </thead>
               <tbody>
                 <tr className="bg-white hover:bg-secondary/60 transition-colors">
-                  <td className="p-3 border-b"><strong>Speeding, 10&ndash;30% over limit</strong></td>
+                  <td className="p-3 border-b"><strong>Speeding, 10–30% over limit</strong></td>
                   <td className="p-3 border-b text-right">2,719 TL</td>
                   <td className="p-3 border-b text-right">2,039 TL</td>
                   <td className="p-3 border-b text-right text-green-700">2,339 TL</td>
@@ -183,7 +183,7 @@ const TrafficFines = () => {
                   <td className="p-3 border-b text-right">2,719 TL</td>
                 </tr>
                 <tr className="bg-[#F7F5F0] hover:bg-secondary/60 transition-colors">
-                  <td className="p-3 border-b"><strong>Speeding, 30&ndash;50% over limit</strong></td>
+                  <td className="p-3 border-b"><strong>Speeding, 30–50% over limit</strong></td>
                   <td className="p-3 border-b text-right">5,662 TL</td>
                   <td className="p-3 border-b text-right">4,247 TL</td>
                   <td className="p-3 border-b text-right text-green-700">4,547 TL</td>
@@ -228,7 +228,7 @@ const TrafficFines = () => {
 
           <WarningBox>
             <p className="text-gray-800 leading-relaxed">
-              <strong>The pattern is not intuitive.</strong> At Oscar&rsquo;s 25% fee, calculated on the base fine, the fee is almost exactly the size of the 25% discount the state gives for early payment — the two cancel out and you pay close to the <strong>full, undiscounted base fine</strong>. At Garenta&rsquo;s 30%, the fee is larger than the discount, so you pay <strong>more than the base fine</strong>: the government&rsquo;s early-payment saving never reaches you at all. Cizgi&rsquo;s flat 300 TL is the only structure here that leaves you below the headline figure on a large fine — though on a small parking penalty a flat fee costs more than a percentage.
+              <strong>The pattern is not intuitive.</strong> At Oscar’s 25% fee, calculated on the base fine, the fee is almost exactly the size of the 25% discount the state gives for early payment — the two cancel out and you pay close to the <strong>full, undiscounted base fine</strong>. At Garenta’s 30%, the fee is larger than the discount, so you pay <strong>more than the base fine</strong>: the government’s early-payment saving never reaches you at all. Cizgi’s flat 300 TL is the only structure here that leaves you below the headline figure on a large fine — though on a small parking penalty a flat fee costs more than a percentage.
             </p>
           </WarningBox>
 
@@ -249,19 +249,19 @@ const TrafficFines = () => {
             Can You Pay a Turkish Traffic Fine Yourself?
           </h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            <strong>No — not on a Turkish-plated hire car, and the portal everyone recommends is the wrong one.</strong> The advice that circulates on expat forums — &ldquo;just pay it on the GİB portal&rdquo; — does not apply to your situation, and it is worth explaining why clearly. The{" "}
+            <strong>No — not on a Turkish-plated hire car, and the portal everyone recommends is the wrong one.</strong> The advice that circulates on expat forums — “just pay it on the GİB portal” — does not apply to your situation, and it is worth explaining why clearly. The{" "}
             <a
               href="https://dijital.gib.gov.tr/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary hover:underline"
             >
-              Revenue Administration&rsquo;s digital tax office
+              Revenue Administration’s digital tax office
             </a>{" "}
-            hosts a <strong>&ldquo;Yabancı Plakalı Araç Ödemeleri&rdquo;</strong> (Foreign-Plated Vehicle Payments) section, and it is ring-fenced for exactly what its name says: vehicles carrying <strong>foreign</strong> number plates, typically someone who drove their own car across the border into Türkiye. A car hired from a desk at Dalaman carries a <strong>Turkish</strong> plate, so this section simply does not recognise it, regardless of your own nationality.
+            hosts a <strong>“Yabancı Plakalı Araç Ödemeleri”</strong> (Foreign-Plated Vehicle Payments) section, and it is ring-fenced for exactly what its name says: vehicles carrying <strong>foreign</strong> number plates, typically someone who drove their own car across the border into Türkiye. A car hired from a desk at Dalaman carries a <strong>Turkish</strong> plate, so this section simply does not recognise it, regardless of your own nationality.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            The deeper reason is structural: Turkish-plated vehicles are linked in the tax system to the registered owner&rsquo;s T.C. Kimlik number, or the corporate tax number (VKN) where the owner is a company — in this case, the rental firm. A tourist holds neither, so GİB İnteraktif and e-Devlet will ask for credentials a visitor does not have. That said, it is occasionally reported that a <strong>PTT counter or a bank branch</strong> will accept a payment against a Turkish-plated fine if you present the penalty record number and the vehicle&rsquo;s plate — but this is not documented as a reliable route, and it is not something to plan around. The rental company, holding the VKN the system recognises, remains the party you should expect to settle the debt.
+            The deeper reason is structural: Turkish-plated vehicles are linked in the tax system to the registered owner’s T.C. Kimlik number, or the corporate tax number (VKN) where the owner is a company — in this case, the rental firm. A tourist holds neither, so GİB İnteraktif and e-Devlet will ask for credentials a visitor does not have. That said, it is occasionally reported that a <strong>PTT counter or a bank branch</strong> will accept a payment against a Turkish-plated fine if you present the penalty record number and the vehicle’s plate — but this is not documented as a reliable route, and it is not something to plan around. The rental company, holding the VKN the system recognises, remains the party you should expect to settle the debt.
           </p>
         </div>
       </Section>
@@ -301,22 +301,22 @@ const TrafficFines = () => {
               </thead>
               <tbody>
                 <tr className="bg-white hover:bg-secondary/60 transition-colors">
-                  <td className="p-3 border-b"><strong>Days 1&ndash;15</strong></td>
+                  <td className="p-3 border-b"><strong>Days 1–15</strong></td>
                   <td className="p-3 border-b text-green-700">Base toll only — no penalty</td>
                 </tr>
                 <tr className="bg-[#F7F5F0] hover:bg-secondary/60 transition-colors">
-                  <td className="p-3 border-b"><strong>Days 16&ndash;45</strong></td>
-                  <td className="p-3 border-b text-amber-700">Base toll + 1&times; the toll amount (you pay double)</td>
+                  <td className="p-3 border-b"><strong>Days 16–45</strong></td>
+                  <td className="p-3 border-b text-amber-700">Base toll + 1× the toll amount (you pay double)</td>
                 </tr>
                 <tr className="bg-white hover:bg-secondary/60 transition-colors">
                   <td className="p-3 border-b"><strong>After day 45</strong></td>
-                  <td className="p-3 border-b text-red-700">Base toll + 4&times; the toll amount — five times the original toll in total</td>
+                  <td className="p-3 border-b text-red-700">Base toll + 4× the toll amount — five times the original toll in total</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mt-6">
-            The HGS sticker on a hire car is registered to the rental company&rsquo;s own corporate account, not yours. If the firm lets that account&rsquo;s balance run dry, the multiplier above is generated automatically on their side — and it is routinely passed straight to the renter&rsquo;s card, often appearing only as a vague &ldquo;HGS usage fee&rdquo; line with no breakdown. Garenta specifically charges 12% on top of HGS toll usage. If you are driving in from Dalaman and crossing any tolled sections en route, our{" "}
+            The HGS sticker on a hire car is registered to the rental company’s own corporate account, not yours. If the firm lets that account’s balance run dry, the multiplier above is generated automatically on their side — and it is routinely passed straight to the renter’s card, often appearing only as a vague “HGS usage fee” line with no breakdown. Garenta specifically charges 12% on top of HGS toll usage. If you are driving in from Dalaman and crossing any tolled sections en route, our{" "}
             <Link to="/dalaman-airport-car-rental/" className="text-primary hover:underline">
               Dalaman Airport pickup and HGS toll guide
             </Link>{" "}
@@ -335,7 +335,7 @@ const TrafficFines = () => {
           <div className="grid md:grid-cols-2 gap-8 items-start">
             <div>
               <p className="text-gray-700 leading-relaxed mb-4">
-                An illegally parked hire car in the Fethiye area that gets towed is taken to <strong>Ecesu Oto Kurtarma – Oto Park ve İcra Deposu</strong>, on the D400 bypass in the Çamköy neighbourhood. Muğla is classified as a <strong>&ldquo;2nd Region&rdquo;</strong> zone under the 2026 official trustee (yediemin) tariff.
+                An illegally parked hire car in the Fethiye area that gets towed is taken to <strong>Ecesu Oto Kurtarma – Oto Park ve İcra Deposu</strong>, on the D400 bypass in the Çamköy neighbourhood. Muğla is classified as a <strong>“2nd Region”</strong> zone under the 2026 official trustee (yediemin) tariff.
               </p>
               <div className="overflow-x-auto rounded-lg border border-gray-200">
                 <table className="w-full border-collapse text-sm">
@@ -352,7 +352,7 @@ const TrafficFines = () => {
                     </tr>
                     <tr className="bg-[#F7F5F0] hover:bg-secondary/60 transition-colors">
                       <td className="p-3 border-b">Per kilometre towed</td>
-                      <td className="p-3 border-b text-right">73.40&ndash;98 TL / km</td>
+                      <td className="p-3 border-b text-right">73.40–98 TL / km</td>
                     </tr>
                     <tr className="bg-white hover:bg-secondary/60 transition-colors">
                       <td className="p-3 border-b">Storage</td>
