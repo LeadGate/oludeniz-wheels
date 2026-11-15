@@ -60,7 +60,7 @@ const DalamanAirport = () => {
         "@type": "ListItem",
         position: 2,
         name: "Airport Guide",
-        item: "https://oludeniz-rent-a-car.com/dalaman-airport-car-rental",
+        item: "https://oludeniz-rent-a-car.com/dalaman-airport-car-rental/",
       },
     ],
   };

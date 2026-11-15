@@ -70,7 +70,7 @@ const TipsInsurance = () => {
         "@type": "ListItem",
         position: 2,
         name: "Tips & Insurance",
-        item: "https://oludeniz-rent-a-car.com/rental-tips-insurance",
+        item: "https://oludeniz-rent-a-car.com/rental-tips-insurance/",
       },
     ],
   };

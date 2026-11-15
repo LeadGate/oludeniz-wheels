@@ -66,7 +66,7 @@ const ScenicDrives = () => {
         "@type": "ListItem",
         position: 2,
         name: "Scenic Drives",
-        item: "https://oludeniz-rent-a-car.com/scenic-drives-from-oludeniz",
+        item: "https://oludeniz-rent-a-car.com/scenic-drives-from-oludeniz/",
       },
     ],
   };

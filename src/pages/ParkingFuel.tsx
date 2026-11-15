@@ -60,7 +60,7 @@ const ParkingFuel = () => {
         "@type": "ListItem",
         position: 2,
         name: "Parking & Fuel",
-        item: "https://oludeniz-rent-a-car.com/parking-fuel-guide",
+        item: "https://oludeniz-rent-a-car.com/parking-fuel-guide/",
       },
     ],
   };

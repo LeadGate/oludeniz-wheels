@@ -82,7 +82,7 @@ const FAQ = () => {
         "@type": "ListItem",
         position: 2,
         name: "FAQ",
-        item: "https://oludeniz-rent-a-car.com/faq",
+        item: "https://oludeniz-rent-a-car.com/faq/",
       },
     ],
   };
