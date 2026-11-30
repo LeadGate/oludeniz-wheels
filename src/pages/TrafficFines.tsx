@@ -83,7 +83,7 @@ const TrafficFines = () => {
       {/* Intro / answer-first */}
       <Section className="intro-section">
         <div className="max-w-4xl mx-auto">
-          <p className="text-sm text-muted-foreground mb-4">Last verified: 2 August 2026</p>
+          <p className="text-sm text-muted-foreground mb-4">Last verified: 30 November 2026</p>
           <InfoBox>
             <p className="text-gray-800 leading-relaxed mb-3">
               <strong>The short answer.</strong> Since 27 February 2026 the notice goes to the renter, not the rental firm — but you still cannot settle it yourself, so the firm pays it and bills your card with its own fee attached.
@@ -175,28 +175,36 @@ const TrafficFines = () => {
               </thead>
               <tbody>
                 <tr className="bg-white hover:bg-secondary/60 transition-colors">
-                  <td className="p-3 border-b"><strong>Speeding, 10–30% over limit</strong></td>
-                  <td className="p-3 border-b text-right">2,719 TL</td>
-                  <td className="p-3 border-b text-right">2,039 TL</td>
-                  <td className="p-3 border-b text-right text-green-700">2,339 TL</td>
-                  <td className="p-3 border-b text-right text-red-700">2,855 TL</td>
-                  <td className="p-3 border-b text-right">2,719 TL</td>
+                  <td className="p-3 border-b"><strong>Speeding, 11–15 km/h over (non-urban) / 6–10 km/h (built-up)</strong></td>
+                  <td className="p-3 border-b text-right">2,000 TL</td>
+                  <td className="p-3 border-b text-right">1,500 TL</td>
+                  <td className="p-3 border-b text-right text-green-700">1,800 TL</td>
+                  <td className="p-3 border-b text-right text-red-700">2,100 TL</td>
+                  <td className="p-3 border-b text-right">2,000 TL</td>
                 </tr>
                 <tr className="bg-[#F7F5F0] hover:bg-secondary/60 transition-colors">
-                  <td className="p-3 border-b"><strong>Speeding, 30–50% over limit</strong></td>
-                  <td className="p-3 border-b text-right">5,662 TL</td>
-                  <td className="p-3 border-b text-right">4,247 TL</td>
-                  <td className="p-3 border-b text-right text-green-700">4,547 TL</td>
-                  <td className="p-3 border-b text-right text-red-700">5,945 TL</td>
-                  <td className="p-3 border-b text-right">5,662 TL</td>
+                  <td className="p-3 border-b"><strong>Speeding, 26–30 km/h over (non-urban) / 21–25 km/h (built-up)</strong></td>
+                  <td className="p-3 border-b text-right">8,000 TL</td>
+                  <td className="p-3 border-b text-right">6,000 TL</td>
+                  <td className="p-3 border-b text-right text-green-700">6,300 TL</td>
+                  <td className="p-3 border-b text-right text-red-700">8,400 TL</td>
+                  <td className="p-3 border-b text-right">8,000 TL</td>
                 </tr>
                 <tr className="bg-white hover:bg-secondary/60 transition-colors">
-                  <td className="p-3 border-b"><strong>Speeding, more than 50% over</strong></td>
-                  <td className="p-3 border-b text-right">11,631 TL</td>
-                  <td className="p-3 border-b text-right">8,723 TL</td>
-                  <td className="p-3 border-b text-right text-green-700">9,023 TL</td>
-                  <td className="p-3 border-b text-right text-red-700">12,213 TL</td>
-                  <td className="p-3 border-b text-right">11,631 TL</td>
+                  <td className="p-3 border-b"><strong>Speeding, 31–40 km/h over (non-urban) / 26–35 km/h (built-up)</strong></td>
+                  <td className="p-3 border-b text-right">12,000 TL</td>
+                  <td className="p-3 border-b text-right">9,000 TL</td>
+                  <td className="p-3 border-b text-right text-green-700">9,300 TL</td>
+                  <td className="p-3 border-b text-right text-red-700">12,600 TL</td>
+                  <td className="p-3 border-b text-right">12,000 TL</td>
+                </tr>
+                <tr className="bg-[#F7F5F0] hover:bg-secondary/60 transition-colors">
+                  <td className="p-3 border-b"><strong>Speeding, 71+ km/h over (non-urban) / 66+ km/h (built-up), licence withdrawn 90 days</strong></td>
+                  <td className="p-3 border-b text-right">30,000 TL</td>
+                  <td className="p-3 border-b text-right">22,500 TL</td>
+                  <td className="p-3 border-b text-right text-green-700">22,800 TL</td>
+                  <td className="p-3 border-b text-right text-red-700">31,500 TL</td>
+                  <td className="p-3 border-b text-right">30,000 TL</td>
                 </tr>
                 <tr className="bg-[#F7F5F0] hover:bg-secondary/60 transition-colors">
                   <td className="p-3 border-b"><strong>Running a red light</strong></td>
@@ -215,12 +223,20 @@ const TrafficFines = () => {
                   <td className="p-3 border-b text-right">1,246 TL</td>
                 </tr>
                 <tr className="bg-[#F7F5F0] hover:bg-secondary/60 transition-colors">
-                  <td className="p-3 border-b"><strong>Driving the wrong way</strong></td>
-                  <td className="p-3 border-b text-right">25,000 TL</td>
-                  <td className="p-3 border-b text-right">18,750 TL</td>
-                  <td className="p-3 border-b text-right text-green-700">19,050 TL</td>
-                  <td className="p-3 border-b text-right text-red-700">26,250 TL</td>
-                  <td className="p-3 border-b text-right">25,000 TL</td>
+                  <td className="p-3 border-b"><strong>Driving the wrong way, divided road in a built-up area</strong></td>
+                  <td className="p-3 border-b text-right">20,000 TL</td>
+                  <td className="p-3 border-b text-right">15,000 TL</td>
+                  <td className="p-3 border-b text-right text-green-700">15,300 TL</td>
+                  <td className="p-3 border-b text-right text-red-700">21,000 TL</td>
+                  <td className="p-3 border-b text-right">20,000 TL</td>
+                </tr>
+                <tr className="bg-white hover:bg-secondary/60 transition-colors">
+                  <td className="p-3 border-b"><strong>Driving the wrong way, motorway or divided road outside a built-up area (+60 days licence withdrawal)</strong></td>
+                  <td className="p-3 border-b text-right">90,000 TL</td>
+                  <td className="p-3 border-b text-right">67,500 TL</td>
+                  <td className="p-3 border-b text-right text-green-700">67,800 TL</td>
+                  <td className="p-3 border-b text-right text-red-700">94,500 TL</td>
+                  <td className="p-3 border-b text-right">90,000 TL</td>
                 </tr>
               </tbody>
             </table>
@@ -231,6 +247,12 @@ const TrafficFines = () => {
               <strong>The pattern is not intuitive.</strong> At Oscar’s 25% fee, calculated on the base fine, the fee is almost exactly the size of the 25% discount the state gives for early payment — the two cancel out and you pay close to the <strong>full, undiscounted base fine</strong>. At Garenta’s 30%, the fee is larger than the discount, so you pay <strong>more than the base fine</strong>: the government’s early-payment saving never reaches you at all. Cizgi’s flat 300 TL is the only structure here that leaves you below the headline figure on a large fine — though on a small parking penalty a flat fee costs more than a percentage.
             </p>
           </WarningBox>
+
+          <p className="text-gray-700 leading-relaxed mt-6">
+            <strong>Speeding is no longer priced by percentage over the limit.</strong> Under Law No. 7574 (Highway Traffic Law, Article 51, in force from 27 February 2026) the fine depends on how many km/h you are over: in a built-up area it starts at 6 km/h over (2,000 TL for 6–10 km/h, 4,000 TL for 11–15, up to 30,000 TL from 66 km/h), outside a built-up area it starts at 11 km/h over (2,000 TL for 11–15 km/h, up to 30,000 TL from 71 km/h). The three top bands also bring a licence withdrawal of 30, 60 and 90 days. The earlier percentage-based figures (2,719 / 5,662 / 11,631 TL) no longer apply. The same law set phone use at the wheel at 5,000 TL (10,000 TL for a second offence within a year), a second red light within a year at 10,000 TL, and a first drink-driving offence at 25,000 TL plus six months’ licence withdrawal (limit 0.50‰ for private cars, 0.20‰ for other vehicles). Source: the{" "}
+            <a href="https://www.resmigazete.gov.tr/eskiler/2026/02/20260227-0.htm" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Resmî Gazete of 27 February 2026 (No. 33181)</a>{" "}
+            and the Interior Ministry’s 2026 traffic fine guide.
+          </p>
 
           <p className="text-gray-700 leading-relaxed mt-6">
             This is the documented basis for how these three firms describe their fees, not a guarantee — a firm could in principle calculate its percentage on the discounted amount instead, which would produce lower totals than shown here. Two firms sit outside the table on other terms. <strong>Garenta</strong> also charges 12% on HGS toll usage specifically, separate from its 30% fine fee. <strong>Avis Türkiye</strong> and <strong>Budget Türkiye</strong> use a variable model — the discounted fine plus a fixed service fee — but neither publishes the fixed amount, so it cannot be calculated here. The Fethiye-based local operators (Babadan, Yelken, Marin, TinyAkropol, Circular and Apple) do not publish a fine-handling fee at all. Ask for the figure in writing before you sign. For the full catalogue of Turkish fine categories beyond these six, see our{" "}
@@ -277,7 +299,7 @@ const TrafficFines = () => {
           </ul>
           <p className="text-gray-700 leading-relaxed">
             Miss the window and the fine reverts to its full amount, then starts accruing that interest. For a renter the ceiling dispute is largely academic, because the rental company normally settles long before any ceiling would bite. The practical point is simpler: a well-organised firm pays fast and avoids interest altogether; a slow one lets the window close and adds accruing interest to whatever it then bills you. The governing text is Highway Traffic Law No. 2918, as amended by{" "}
-            <a href="https://www.resmigazete.gov.tr/eskiler/2026/02/20260227-1.htm" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+            <a href="https://www.resmigazete.gov.tr/eskiler/2026/02/20260227-0.htm" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
               Law No. 7574 in the Resmî Gazete of 27 February 2026
             </a>.
           </p>
