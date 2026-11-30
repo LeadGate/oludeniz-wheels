@@ -176,67 +176,67 @@ const TrafficFines = () => {
               <tbody>
                 <tr className="bg-white hover:bg-secondary/60 transition-colors">
                   <td className="p-3 border-b"><strong>Speeding, 11–15 km/h over (non-urban) / 6–10 km/h (built-up)</strong></td>
-                  <td className="p-3 border-b text-right">2,000 TL</td>
-                  <td className="p-3 border-b text-right">1,500 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">2,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">1,500 TL</td>
                   <td className="p-3 border-b text-right text-green-700">1,800 TL</td>
                   <td className="p-3 border-b text-right text-red-700">2,100 TL</td>
-                  <td className="p-3 border-b text-right">2,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">2,000 TL</td>
                 </tr>
                 <tr className="bg-[#F7F5F0] hover:bg-secondary/60 transition-colors">
                   <td className="p-3 border-b"><strong>Speeding, 26–30 km/h over (non-urban) / 21–25 km/h (built-up)</strong></td>
-                  <td className="p-3 border-b text-right">8,000 TL</td>
-                  <td className="p-3 border-b text-right">6,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">8,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">6,000 TL</td>
                   <td className="p-3 border-b text-right text-green-700">6,300 TL</td>
                   <td className="p-3 border-b text-right text-red-700">8,400 TL</td>
-                  <td className="p-3 border-b text-right">8,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">8,000 TL</td>
                 </tr>
                 <tr className="bg-white hover:bg-secondary/60 transition-colors">
                   <td className="p-3 border-b"><strong>Speeding, 31–40 km/h over (non-urban) / 26–35 km/h (built-up)</strong></td>
-                  <td className="p-3 border-b text-right">12,000 TL</td>
-                  <td className="p-3 border-b text-right">9,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">12,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">9,000 TL</td>
                   <td className="p-3 border-b text-right text-green-700">9,300 TL</td>
                   <td className="p-3 border-b text-right text-red-700">12,600 TL</td>
-                  <td className="p-3 border-b text-right">12,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">12,000 TL</td>
                 </tr>
                 <tr className="bg-[#F7F5F0] hover:bg-secondary/60 transition-colors">
                   <td className="p-3 border-b"><strong>Speeding, 71+ km/h over (non-urban) / 66+ km/h (built-up), licence withdrawn 90 days</strong></td>
-                  <td className="p-3 border-b text-right">30,000 TL</td>
-                  <td className="p-3 border-b text-right">22,500 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">30,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">22,500 TL</td>
                   <td className="p-3 border-b text-right text-green-700">22,800 TL</td>
                   <td className="p-3 border-b text-right text-red-700">31,500 TL</td>
-                  <td className="p-3 border-b text-right">30,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">30,000 TL</td>
                 </tr>
                 <tr className="bg-[#F7F5F0] hover:bg-secondary/60 transition-colors">
                   <td className="p-3 border-b"><strong>Running a red light</strong></td>
-                  <td className="p-3 border-b text-right">5,000 TL</td>
-                  <td className="p-3 border-b text-right">3,750 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">5,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">3,750 TL</td>
                   <td className="p-3 border-b text-right text-green-700">4,050 TL</td>
                   <td className="p-3 border-b text-right text-red-700">5,250 TL</td>
-                  <td className="p-3 border-b text-right">5,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">5,000 TL</td>
                 </tr>
                 <tr className="bg-white hover:bg-secondary/60 transition-colors">
                   <td className="p-3 border-b"><strong>Illegal or incorrect parking</strong></td>
-                  <td className="p-3 border-b text-right">1,246 TL</td>
-                  <td className="p-3 border-b text-right">935 TL</td>
-                  <td className="p-3 border-b text-right">1,235 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">1,246 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">935 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">1,235 TL</td>
                   <td className="p-3 border-b text-right text-red-700">1,308 TL</td>
-                  <td className="p-3 border-b text-right">1,246 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">1,246 TL</td>
                 </tr>
                 <tr className="bg-[#F7F5F0] hover:bg-secondary/60 transition-colors">
                   <td className="p-3 border-b"><strong>Driving the wrong way, divided road in a built-up area</strong></td>
-                  <td className="p-3 border-b text-right">20,000 TL</td>
-                  <td className="p-3 border-b text-right">15,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">20,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">15,000 TL</td>
                   <td className="p-3 border-b text-right text-green-700">15,300 TL</td>
                   <td className="p-3 border-b text-right text-red-700">21,000 TL</td>
-                  <td className="p-3 border-b text-right">20,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">20,000 TL</td>
                 </tr>
                 <tr className="bg-white hover:bg-secondary/60 transition-colors">
                   <td className="p-3 border-b"><strong>Driving the wrong way, motorway or divided road outside a built-up area (+60 days licence withdrawal)</strong></td>
-                  <td className="p-3 border-b text-right">90,000 TL</td>
-                  <td className="p-3 border-b text-right">67,500 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">90,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">67,500 TL</td>
                   <td className="p-3 border-b text-right text-green-700">67,800 TL</td>
                   <td className="p-3 border-b text-right text-red-700">94,500 TL</td>
-                  <td className="p-3 border-b text-right">90,000 TL</td>
+                  <td className="p-3 border-b text-right whitespace-nowrap">90,000 TL</td>
                 </tr>
               </tbody>
             </table>
@@ -370,7 +370,7 @@ const TrafficFines = () => {
                   <tbody>
                     <tr className="bg-white hover:bg-secondary/60 transition-colors">
                       <td className="p-3 border-b">Recovery / hook-up base fee</td>
-                      <td className="p-3 border-b text-right">735 TL</td>
+                      <td className="p-3 border-b text-right whitespace-nowrap">735 TL</td>
                     </tr>
                     <tr className="bg-[#F7F5F0] hover:bg-secondary/60 transition-colors">
                       <td className="p-3 border-b">Per kilometre towed</td>
