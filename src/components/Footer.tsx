@@ -55,7 +55,7 @@ const Footer = () => (
       </div>
       <div className="mt-8 pt-6 border-t border-border flex flex-col md:flex-row justify-between items-center gap-2 text-sm text-muted-foreground">
         <span>© {new Date().getFullYear()} oludeniz-rent-a-car.com</span>
-        <span>Last updated: November 2026</span>
+        <span>Last updated: December 2026</span>
       </div>
     </div>
   </footer>

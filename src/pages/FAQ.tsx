@@ -10,11 +10,11 @@ import AffiliateWidget from "@/components/AffiliateWidget";
 const faqData = [
   {
     question: "Do I actually need to rent a car in \u00d6l\u00fcdeniz?",
-    answer: `A car is useful for regional sightseeing in \u00d6l\u00fcdeniz, but a car is not necessary if you only want beach days and short local transfers. The dolmu\u015f between \u00d6l\u00fcdeniz and Fethiye runs about every 10 minutes and costs 25\u201335 TL per passenger, while Blue Lagoon parking can cost 500\u2013650 TL for car entry in peak season. For day trips to Sakl\u0131kent Gorge, Patara Beach, Kayak\u00f6y, Tlos, Pinara, Xanthos, Letoon, Faralya, Kabak Beach, Butterfly Valley (Kelebekler Vadisi), and Gemiler Island, a rental car saves time on the Lycian Coast and the Turquoise Coast.`,
+    answer: `A car is useful for regional sightseeing in \u00d6l\u00fcdeniz, but a car is not necessary if you only want beach days and short local transfers. The dolmu\u015f between \u00d6l\u00fcdeniz and Fethiye runs about every 10 minutes and costs 107 TL for a full-fare adult on the official MUTTA\u015e route 3-40 tariff (60 TL for students), while Blue Lagoon parking can cost 500\u2013650 TL for car entry in peak season. For day trips to Sakl\u0131kent Gorge, Patara Beach, Kayak\u00f6y, Tlos, Pinara, Xanthos, Letoon, Faralya, Kabak Beach, Butterfly Valley (Kelebekler Vadisi), and Gemiler Island, a rental car saves time on the Lycian Coast and the Turquoise Coast.`,
   },
   {
     question: "How far is Dalaman Airport from \u00d6l\u00fcdeniz?",
-    answer: `Dalaman Airport (DLM) is 60 km from \u00d6l\u00fcdeniz and the drive usually takes 75\u201390 minutes via the D400 highway or the G\u00f6cek Tunnel route. Rental counters are typically in the airport terminal, and many providers use a meet-and-greet service in the arrivals hall with a name sign for handover. The G\u00f6cek Tunnel toll is 75 TL per vehicle in 2026, while the older mountain road is free but usually adds 15\u201320 minutes.`,
+    answer: `Dalaman Airport (DLM) is 60 km from \u00d6l\u00fcdeniz (the airport operator quotes 55 km and about an hour) and the drive usually takes 75\u201390 minutes via the D400 highway or the G\u00f6cek Tunnel route. Rental counters are typically in the airport terminal, and many providers use a meet-and-greet service in the arrivals hall with a name sign for handover. The G\u00f6cek Tunnel toll is 75 TL per vehicle in 2026, while the older mountain road is free but usually adds 15\u201320 minutes.`,
   },
   {
     question: "Can I use a debit card for the rental deposit?",
@@ -34,7 +34,7 @@ const faqData = [
   },
   {
     question: "Where can I get fuel near \u00d6l\u00fcdeniz?",
-    answer: `There are no fuel stations inside the \u00d6l\u00fcdeniz resort area, so drivers usually refuel in Ovac\u0131k or Fethiye before returning to the beach zone. Ovac\u0131k is about 4\u20135 km away and Fethiye center is about 14 km away, where major brands such as Shell, Opet, and Petrol Ofisi operate on the Mu\u011fla Province road network. As of March 2026, fuel prices were listed at 64.62 TL per litre for petrol and 77.90 TL per litre for diesel, so a full tank is the safest option before a long coastal drive.`,
+    answer: `There are no fuel stations inside the \u00d6l\u00fcdeniz resort area, so drivers usually refuel in Ovac\u0131k or Fethiye before returning to the beach zone. Ovac\u0131k is about 4\u20135 km away and Fethiye center is about 14 km away, where major brands such as Shell, Opet, and Petrol Ofisi operate on the Mu\u011fla Province road network. As of 7 December 2026, Petrol Ofisi listed Fethiye pump prices at 74.80 TL per litre for petrol and 93.60 TL per litre for diesel (March 2026: 64.62 and 77.90 TL), so a full tank is the safest option before a long coastal drive.`,
   },
   {
     question: "What should I watch out for with parking?",
@@ -46,7 +46,7 @@ const faqData = [
   },
   {
     question: "What are the speed limits and traffic fines?",
-    answer: `Turkey\u2019s standard speed limits are 50 km/h in urban areas, 90 km/h on rural roads, and 120 km/h on motorways. In February 2026, Law 7574 was cited as raising several traffic penalties, including 5,000 TL for red-light violations, 2,719 TL for phone use while driving, and 180,000 TL for dangerous driving. Rental agencies normally deduct fines from the security deposit, and many official notices offer a 25% discount if paid within 15 days.`,
+    answer: `Turkey\u2019s standard speed limits are 50 km/h in urban areas, 90 km/h on rural roads, and 120 km/h on motorways. Law 7574 (Resm\u00ee Gazete, 27 February 2026) replaced percentage-based speeding fines with km/h bands: in built-up areas from 2,000 TL for 6\u201310 km/h over the limit up to 30,000 TL for 66 km/h or more, and outside towns from 2,000 TL for 11\u201315 km/h over up to 30,000 TL for 71 km/h or more. Phone use while driving is 5,000 TL (10,000 TL for a second offence within a year, 20,000 TL plus a 30-day licence suspension from the third), running a red light is 5,000 TL, and 180,000 TL applies to chasing another vehicle with intent to attack its driver. Rental agencies normally deduct fines from the security deposit, and the 25% early-payment discount applies if the fine is paid within one month of notification.`,
   },
   {
     question: "When is the best time to rent a car in \u00d6l\u00fcdeniz?",
@@ -149,7 +149,7 @@ const FAQ = () => {
                   a car is not necessary if you only want beach days and short local
                   transfers. The dolmu{"\u015f"} between {"\u00d6"}l{"\u00fc"}deniz and Fethiye
                   runs about every 10 minutes and costs{" "}
-                  <strong>25{"\u2013"}35 TL</strong> per passenger, while Blue Lagoon parking
+                  <strong>107 TL</strong> for a full-fare adult on the official MUTTA{"\u015e"} route 3-40 tariff (60 TL for students), while Blue Lagoon parking
                   can cost <strong>500{"\u2013"}650 TL</strong> for car entry in peak season.
                   For day trips to <strong>Sakl{"\u0131"}kent Gorge</strong>,{" "}
                   <strong>Patara Beach</strong>, <strong>Kayak{"\u00f6"}y</strong>,{" "}
@@ -166,6 +166,7 @@ const FAQ = () => {
               <h3 className="text-left text-lg font-semibold mb-2">How far is Dalaman Airport from {"\u00d6"}l{"\u00fc"}deniz?</h3>
               <div><p className="text-gray-700 leading-relaxed">
                   <strong>Dalaman Airport (DLM)</strong> is 60 km from {"\u00d6"}l{"\u00fc"}deniz
+                  (the airport operator quotes 55 km and about an hour)
                   and the drive usually takes <strong>75{"\u2013"}90 minutes</strong> via the
                   D400 highway or the G{"\u00f6"}cek Tunnel route. Rental counters are
                   typically in the airport terminal, and many providers use a meet-and-greet
@@ -304,9 +305,10 @@ const FAQ = () => {
                   is about 4{"\u2013"}5 km away and Fethiye center is about 14 km away, where
                   major brands such as <strong>Shell</strong>, <strong>Opet</strong>, and{" "}
                   <strong>Petrol Ofisi</strong> operate on the Mu{"\u011f"}la Province road
-                  network. As of March 2026, fuel prices were listed at{" "}
-                  <strong>64.62 TL per litre</strong> for petrol and{" "}
-                  <strong>77.90 TL per litre</strong> for diesel, so a full tank is the
+                  network. As of 7 December 2026, Petrol Ofisi listed Fethiye pump prices at{" "}
+                  <strong>74.80 TL per litre</strong> for petrol and{" "}
+                  <strong>93.60 TL per litre</strong> for diesel (March 2026: 64.62 and
+                  77.90 TL), so a full tank is the
                   safest option before a long coastal drive.
                 </p></div>
             </div>
@@ -355,12 +357,19 @@ const FAQ = () => {
               <div><p className="text-gray-700 leading-relaxed">
                   Turkey's standard speed limits are <strong>50 km/h</strong> in urban areas,{" "}
                   <strong>90 km/h</strong> on rural roads, and <strong>120 km/h</strong> on
-                  motorways. In February 2026, <strong>Law 7574</strong> was cited as raising
-                  several traffic penalties, including <strong>5,000 TL</strong> for
-                  red-light violations, <strong>2,719 TL</strong> for phone use while driving,
-                  and <strong>180,000 TL</strong> for dangerous driving. Rental agencies
-                  normally deduct fines from the security deposit, and many official notices
-                  offer a <strong>25% discount</strong> if paid within 15 days.
+                  motorways. <strong>Law 7574</strong> (Resm{"î"} Gazete, 27 February 2026)
+                  replaced percentage-based speeding fines with km/h bands: in built-up areas
+                  from <strong>2,000 TL</strong> for 6{"–"}10 km/h over the limit up to{" "}
+                  <strong>30,000 TL</strong> for 66 km/h or more, and outside towns from{" "}
+                  <strong>2,000 TL</strong> for 11{"–"}15 km/h over up to{" "}
+                  <strong>30,000 TL</strong> for 71 km/h or more. Phone use while driving is{" "}
+                  <strong>5,000 TL</strong> (10,000 TL for a second offence within a year,
+                  20,000 TL plus a 30-day licence suspension from the third), running a red
+                  light is <strong>5,000 TL</strong>, and <strong>180,000 TL</strong> applies
+                  to chasing another vehicle with intent to attack its driver. Rental agencies
+                  normally deduct fines from the security deposit, and the{" "}
+                  <strong>25% early-payment discount</strong> applies if the fine is paid
+                  within one month of notification.
                 </p></div>
             </div>
           </div>
