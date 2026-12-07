@@ -10,7 +10,7 @@ import AffiliateWidget from "@/components/AffiliateWidget";
 const faqData = [
   {
     question: "Do I actually need to rent a car in \u00d6l\u00fcdeniz?",
-    answer: `A car is useful for regional sightseeing in \u00d6l\u00fcdeniz, but a car is not necessary if you only want beach days and short local transfers. The dolmu\u015f between \u00d6l\u00fcdeniz and Fethiye runs about every 10 minutes and costs 107 TL for a full-fare adult on the official MUTTA\u015e route 3-40 tariff (60 TL for students), while Blue Lagoon parking can cost 500\u2013650 TL for car entry in peak season. For day trips to Sakl\u0131kent Gorge, Patara Beach, Kayak\u00f6y, Tlos, Pinara, Xanthos, Letoon, Faralya, Kabak Beach, Butterfly Valley (Kelebekler Vadisi), and Gemiler Island, a rental car saves time on the Lycian Coast and the Turquoise Coast.`,
+    answer: `A car is useful for regional sightseeing in \u00d6l\u00fcdeniz, but a car is not necessary if you only want beach days and short local transfers. The dolmu\u015f between \u00d6l\u00fcdeniz and Fethiye runs roughly every 10–15 minutes in the morning (check the MUTTAŞ timetable for the season) and costs 107 TL for a full-fare adult on the official MUTTA\u015e route 3-40 tariff (60 TL for students), while Blue Lagoon parking can cost 500\u2013650 TL for car entry in peak season. For day trips to Sakl\u0131kent Gorge, Patara Beach, Kayak\u00f6y, Tlos, Pinara, Xanthos, Letoon, Faralya, Kabak Beach, Butterfly Valley (Kelebekler Vadisi), and Gemiler Island, a rental car saves time on the Lycian Coast and the Turquoise Coast.`,
   },
   {
     question: "How far is Dalaman Airport from \u00d6l\u00fcdeniz?",
@@ -148,7 +148,7 @@ const FAQ = () => {
                   A car is useful for regional sightseeing in {"\u00d6"}l{"\u00fc"}deniz, but
                   a car is not necessary if you only want beach days and short local
                   transfers. The dolmu{"\u015f"} between {"\u00d6"}l{"\u00fc"}deniz and Fethiye
-                  runs about every 10 minutes and costs{" "}
+                  runs roughly every 10–15 minutes in the morning (check the MUTTAŞ timetable for the season) and costs{" "}
                   <strong>107 TL</strong> for a full-fare adult on the official MUTTA{"\u015e"} route 3-40 tariff (60 TL for students), while Blue Lagoon parking
                   can cost <strong>500{"\u2013"}650 TL</strong> for car entry in peak season.
                   For day trips to <strong>Sakl{"\u0131"}kent Gorge</strong>,{" "}

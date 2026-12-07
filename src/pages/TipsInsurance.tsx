@@ -285,17 +285,17 @@ const TipsInsurance = () => {
                 <tr className="bg-[#F7F5F0]">
                   <td className="p-3 border-b">DUI first offense</td>
                   <td className="p-3 border-b text-right">25,000 TL</td>
-                  <td className="p-3 border-b">BAC limit is 0.05% for solo driving</td>
+                  <td className="p-3 border-b">BAC limit is 0.05% (0.50‰) for private cars, with or without passengers</td>
                 </tr>
                 <tr className="bg-white">
-                  <td className="p-3 border-b">DUI with passengers</td>
-                  <td className="p-3 border-b text-right">25,000 TL to higher penalties</td>
-                  <td className="p-3 border-b">BAC tolerance is effectively zero</td>
+                  <td className="p-3 border-b">DUI in other vehicles (commercial etc.)</td>
+                  <td className="p-3 border-b text-right">25,000 TL, then 50,000 and 150,000 TL for repeats</td>
+                  <td className="p-3 border-b">Limit is 0.20‰ for vehicles other than private cars</td>
                 </tr>
                 <tr className="bg-[#F7F5F0]">
                   <td className="p-3 border-b">Refusing alcohol test</td>
                   <td className="p-3 border-b text-right">150,000 TL</td>
-                  <td className="p-3 border-b">Can include a multi-year licence action</td>
+                  <td className="p-3 border-b">Licence withdrawn for 5 years</td>
                 </tr>
                 <tr className="bg-white">
                   <td className="p-3 border-b">Seatbelt violation</td>
@@ -304,7 +304,7 @@ const TipsInsurance = () => {
                 </tr>
                 <tr className="bg-[#F7F5F0]">
                   <td className="p-3 border-b">Phone use while driving</td>
-                  <td className="p-3 border-b text-right">2,719 TL</td>
+                  <td className="p-3 border-b text-right">5,000 TL</td>
                   <td className="p-3 border-b">Handheld use is targeted by patrols</td>
                 </tr>
                 <tr className="bg-white">
@@ -328,7 +328,7 @@ const TipsInsurance = () => {
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Alcohol, child seats, and fine payment</h3>
           <p className="text-gray-700 mb-4 leading-relaxed">
-            A solo driver must stay under the legal BAC threshold of 0.05%, while any driver carrying passengers should assume zero tolerance in practice. Children under 12 years old, or under 135 cm and 36 kg, must use an appropriate child restraint in the back seat, which matters for family bookings in a Dacia Lodgy or Volkswagen Passat. Caveat: rental companies often pay traffic fines from the deposit to capture the 25% early-payment discount, then add an administration fee to the renter’s bill.
+            A driver of a private car must stay under the legal limit of 0.05% BAC (0.50‰) whether or not passengers are on board, while for other vehicles such as commercial ones the limit is 0.20‰. Children under 12 years old, or under 135 cm and 36 kg, must use an appropriate child restraint in the back seat, which matters for family bookings in a Dacia Lodgy or Volkswagen Passat. Caveat: rental companies often pay traffic fines from the deposit to capture the 25% early-payment discount, then add an administration fee to the renter’s bill.
           </p>
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Emergency and enforcement basics</h3>
