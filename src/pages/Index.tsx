@@ -254,7 +254,7 @@ const Index = () => {
                   <th className="p-3 text-left">Company</th>
                   <th className="p-3 text-left">Typical Advantage</th>
                   <th className="p-3 text-left">Service Detail</th>
-                  <th className="p-3 text-left">E-E-A-T Signal</th>
+                  <th className="p-3 text-left">What stands out</th>
                 </tr>
               </thead>
               <tbody>
